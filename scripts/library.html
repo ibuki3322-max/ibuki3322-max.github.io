@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <style>@view-transition { navigation: auto }</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="google-site-verification" content="wzS03_viZhKnb1cf6K10en1ADUbX7fwAQL2XZ6z2tBk">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <meta name="author" content="Ibuki Yoshida">
+  <link rel="canonical" href="$canonical">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:image" content="$image">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="$image">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/library.css">
+  <link rel="stylesheet" href="assets/motion.css">
+  <script defer src="assets/apps-data.js"></script>
+  <script defer src="assets/library.js"></script>
+</head>
+<body class="$page">
+$symbols
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ibuki Yoshida トップ"><img width="36" height="36" src="assets/mark.svg" alt="">Ibuki Yoshida</a>
+    <nav aria-label="メインメニュー">
+      <a href="index.html"$homeActive>$homeIcon<span>アプリ一覧</span></a>
+      <a href="multiplayer.html"$gamesActive>$gamesIcon<span>みんなで遊ぶ</span></a>
+      <button type="button" class="ranking">人気ランキング</button>
+    </nav>
+    <div class="links">
+      <button type="button" class="find" aria-label="検索">$search</button>
+      <button type="button" class="saved" aria-pressed="false" aria-label="お気に入りのみ表示">$heart<span>お気に入り</span></button>
+      <a class="store" href="$developer" target="_blank" rel="noopener noreferrer">App Store $out</a>
+    </div>
+  </div>
+</header>
+<main>
+  $showcase
+  <section id="apps" class="wrap" aria-labelledby="headline">
+    <div class="section-title">
+      <h1 id="headline">$heading <span>$count</span></h1>
+      <div class="tools" role="search">
+        <label class="search">$search<input id="searchInput" type="search" aria-label="$placeholder" placeholder="$placeholder" autocomplete="off"><kbd>/</kbd></label>
+        <button class="random" type="button" aria-label="表示中の作品からランダムに選ぶ" title="ランダムに1本選ぶ">$dice</button>
+      </div>
+    </div>
+    <div class="toolbar">
+      <button class="quick" type="button" aria-label="検索に戻る" title="検索に戻る" hidden>$search</button>
+      <div class="categories" role="group" aria-label="$filterLabel">$filters</div>
+      <div class="options">
+        <label class="sort">$sort
+          <select id="sortSelect" aria-label="並び順">
+            <option value="recommended">おすすめ順</option>
+            <option value="popular">人気順</option>
+            <option value="newest">新着順</option>
+            <option value="name">名前順</option>
+          </select>$down
+        </label>
+        <div class="switch" role="group" aria-label="表示形式">
+          <button type="button" data-layout="grid" aria-label="グリッド表示" aria-pressed="true">$grid</button>
+          <button type="button" data-layout="list" aria-label="リスト表示" aria-pressed="false">$list</button>
+        </div>
+      </div>
+    </div>
+    <p id="source" hidden></p>
+    <div id="status" hidden>
+      <span id="resultCount" role="status"></span>
+      <button class="reset" type="button">絞り込みを解除 $close</button>
+    </div>
+    <div class="cards" id="appsGridContainer">
+$cards
+    </div>
+    <div id="emptyState" hidden>
+      <img src="assets/mark.svg" width="48" height="48" alt="">
+      <h2></h2><p></p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <small>© 2026 Ibuki Yoshida</small>
+  <a class="mobile-store" href="$developer" target="_blank" rel="noopener noreferrer">App Store $out</a>
+  <a href="$contact" target="_blank" rel="noopener noreferrer">お問い合わせ $out</a>
+  <a href="#">ページ上部へ $up</a>
+</footer>
+<dialog aria-labelledby="pickTitle">
+  <div class="dialog-head"><strong id="pickTitle">$dice ランダムピックアップ</strong><button class="dismiss" type="button" aria-label="閉じる">$close</button></div>
+  <div id="pick"></div>
+  <button type="button" class="again">もう一度選ぶ $arrow</button>
+</dialog>
+</body>
+</html>

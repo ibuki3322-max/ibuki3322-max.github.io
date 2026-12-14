@@ -5,16 +5,16 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/5f/2f/085f2fde-7f84-d4c9-1832-dd1b95359786/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/61/9c/51619cf3-4653-17f9-c130-88e06d64952b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "「みんなの価値観、本当にズレてない？」",
     "url": "https://apps.apple.com/jp/app/%E4%BE%A1%E5%80%A4%E3%82%BA%E3%83%AC-%E4%BE%A1%E5%80%A4%E8%A6%B3%E5%8D%94%E5%8A%9B%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0/id6787983567?uo=4",
     "releaseDate": "2026-07-06T07:00:00Z",
     "featured": true,
     "badgeText": "人気",
     "displayName": "価値ズレ！ - 価値観協力オンラインゲーム",
-    "subtitle": "価値観協力オンラインゲーム",
+    "subtitle": "みんなの価値観を当てる協力ゲーム",
     "multiplayer": {
-      "order": 4,
+      "order": 12,
       "title": "価値ズレ！ - 価値観協力オンラインゲーム",
       "playerCount": "最大8人・1台でも",
       "summary": "みんなの価値観を予想し、すり合わせてクリアを目指すパーティーゲーム。",
@@ -39,7 +39,8 @@
       ]
     },
     "officialUrl": "https://kachizure.pages.dev/",
-    "androidTestUrl": "https://kachizure.pages.dev/android/"
+    "androidTestUrl": "https://kachizure.pages.dev/android/",
+    "keywords": "かちずれ"
   },
   {
     "id": "6793203167",
@@ -47,16 +48,16 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/c5/e5/81c5e539-2767-f867-4b90-888c06245d09/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/fe/3e/1ffe3eeb-f44a-dcce-eed1-62c11e8be9fa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "イントロが流れた瞬間、曲名がわかる——その一瞬に自信がありますか？",
     "url": "https://apps.apple.com/jp/app/%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AD%E3%82%AD%E3%83%B3%E3%82%B0-%E9%9F%B3%E6%A5%BD%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AD%E3%82%AF%E3%82%A4%E3%82%BA/id6793203167?uo=4",
     "releaseDate": "2026-07-26T07:00:00Z",
     "featured": true,
     "badgeText": "人気",
     "displayName": "イントロキング - 音楽イントロクイズ",
-    "subtitle": "音楽イントロクイズ",
+    "subtitle": "曲名を早押しで当てる音楽クイズ",
     "multiplayer": {
-      "order": 6,
+      "order": 14,
       "title": "イントロキング - 音楽イントロクイズ",
       "playerCount": "1台で2〜6人",
       "summary": "イントロを聞いて曲名を早押し。1台のiPhoneでパーティー対戦。",
@@ -87,16 +88,16 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/a0/b9/93a0b91a-1990-deba-25b3-057713f62159/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/7f/52/637f52ae-1fc5-814e-a8ef-e57bdf2f3d57/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "「お絵描きタワーバトル」は、自分で描いた形をそのままタワーに積み上げていく対戦パズルタワーゲームです。",
     "url": "https://apps.apple.com/jp/app/%E3%81%8A%E7%B5%B5%E6%8F%8F%E3%81%8D%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%90%E3%83%88%E3%83%AB/id6788985782?uo=4",
     "releaseDate": "2026-07-10T07:00:00Z",
     "featured": true,
     "badgeText": "",
     "displayName": "お絵描きタワーバトル",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "描いた絵を積み上げて対戦！",
     "multiplayer": {
-      "order": 10,
+      "order": 18,
       "title": "お絵描きタワーバトル",
       "playerCount": "1台で対戦",
       "summary": "自分で描いた形を積み上げて勝負。端末を交互に使って対戦。",
@@ -119,7 +120,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "おえかきたわーばとる"
   },
   {
     "id": "6756776205",
@@ -127,16 +129,16 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/e0/6d/bce06df0-7cb0-4535-7897-c42da9389465/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/30/9c/ff309c84-b90c-afda-17e0-fd9e71e7ac3e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "「指打」は、フリック入力を上達させたいすべての人のためのタイピング練習アプリです。",
     "url": "https://apps.apple.com/jp/app/%E6%8C%87%E6%89%93-%E3%83%95%E3%83%AA%E3%83%83%E3%82%AF%E5%85%A5%E5%8A%9B%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AF%BE%E6%88%A6/id6756776205?uo=4",
     "releaseDate": "2025-12-19T08:00:00Z",
     "featured": true,
     "badgeText": "",
     "displayName": "指打 - フリック入力オンライン対戦",
-    "subtitle": "フリック入力オンライン対戦",
+    "subtitle": "フリック入力でオンライン対戦",
     "multiplayer": {
-      "order": 34,
+      "order": 42,
       "title": "指打 - フリック入力オンライン対戦",
       "playerCount": "オンライン対戦",
       "summary": "フリック入力の腕前をリアルタイムで競うタイピング対戦。",
@@ -154,7 +156,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "ゆびうち ゆびだ"
   },
   {
     "id": "6777719481",
@@ -162,14 +165,14 @@
     "category": "lifestyle",
     "categoryName": "ライフスタイル・健康",
     "tag": "ライフスタイル",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/69/78/cb697879-ab6e-0768-949d-b34458a2c296/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/ed/ab/cdedab25-60e4-66bf-2f47-e15dac9fc845/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
     "desc": "毎日の「何を着よう？」をスマートに解決！",
     "url": "https://apps.apple.com/jp/app/%E3%83%8A%E3%83%8B%E3%82%AD%E3%83%AB-ai%E8%A9%A6%E7%9D%80%E3%81%A8%E6%B4%8B%E6%9C%8D%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BC%E3%83%83%E3%83%88%E7%AE%A1%E7%90%86/id6777719481?uo=4",
     "releaseDate": "2026-06-08T07:00:00Z",
     "featured": true,
     "badgeText": "",
     "displayName": "ナニキル？ - AI試着と洋服クローゼット管理",
-    "subtitle": "AI試着と洋服クローゼット管理"
+    "subtitle": "AI試着とクローゼット管理"
   },
   {
     "id": "6762878617",
@@ -177,7 +180,7 @@
     "category": "productivity",
     "categoryName": "仕事効率化・学習",
     "tag": "SNS・記録",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/c8/b6/abc8b6f7-e3ce-4fdb-eeb3-f859ed77a598/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/3a/82/233a823d-838a-ddbc-b251-3915f5e37c62/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
     "desc": "【日常を2秒で記録、あなただけのVlogになる】",
     "url": "https://apps.apple.com/jp/app/mylog-%E6%97%A5%E5%B8%B8%E3%82%922%E7%A7%92%E3%81%A7%E8%A8%98%E9%8C%B2/id6762878617?uo=4",
     "releaseDate": "2026-04-25T07:00:00Z",
@@ -186,7 +189,8 @@
     "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.ibuki.mylog",
     "officialUrl": "https://mylog-official.com/",
     "displayName": "mylog - 日常を2秒で記録",
-    "subtitle": "日常を2秒で記録"
+    "subtitle": "日常を2秒で記録する日記",
+    "keywords": "まいろぐ"
   },
   {
     "id": "6758374761",
@@ -194,7 +198,7 @@
     "category": "lifestyle",
     "categoryName": "ライフスタイル・健康",
     "tag": "ライフスタイル",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/4e/d7/5b4ed76c-1b78-124f-fcb3-344a59442cc0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/04/f7/0b04f7e8-5761-6fc6-0fa6-27e37debaa7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "「オシテル」は、あなたの推し活をまるごとサポートするオールインワンの記録アプリです。",
     "url": "https://apps.apple.com/jp/app/%E3%82%AA%E3%82%B7%E3%83%86%E3%83%AB-%E6%8E%A8%E3%81%97%E6%B4%BB-%E8%A8%98%E5%BF%B5%E6%97%A5-%E8%B2%AF%E9%87%91/id6758374761?uo=4",
     "releaseDate": "2026-01-29T08:00:00Z",
@@ -205,18 +209,19 @@
   },
   {
     "id": "6762115655",
-    "name": "Novep - 推し妄想チャット",
+    "name": "Novep - AIチャット&キャラ作成",
     "category": "utility",
     "categoryName": "ツール",
     "tag": "エンタメ",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/bf/63/fabf635f-49b4-53ec-c117-8a739ceb720a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/77/b0/e177b006-0d99-0a06-8070-509b01e9f39c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "Novep（ノベップ）は、あなたが想像した理想のキャラクターを生み出し、そのキャラクターと自由に会話を楽しめる新感覚のAIチャット＆ストーリーアプリです。",
-    "url": "https://apps.apple.com/jp/app/novep-%E6%8E%A8%E3%81%97%E5%A6%84%E6%83%B3%E3%83%81%E3%83%A3%E3%83%83%E3%83%88/id6762115655?uo=4",
+    "url": "https://apps.apple.com/jp/app/novep-ai%E3%83%81%E3%83%A3%E3%83%83%E3%83%88-%E3%82%AD%E3%83%A3%E3%83%A9%E4%BD%9C%E6%88%90/id6762115655?uo=4",
     "releaseDate": "2026-04-14T07:00:00Z",
     "featured": true,
     "badgeText": "",
-    "displayName": "Novep - 推し妄想チャット",
-    "subtitle": "推し妄想チャット"
+    "displayName": "Novep - AIチャット&キャラ作成",
+    "subtitle": "AIチャット&キャラ作成",
+    "keywords": "のべっぷ"
   },
   {
     "id": "6760930119",
@@ -224,14 +229,381 @@
     "category": "lifestyle",
     "categoryName": "ライフスタイル・健康",
     "tag": "ライフスタイル",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/16/47/091647b5-9fd1-3346-dee2-4e09df4a8ea4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/40/28/c5402839-975c-b43c-8664-f71af278c8b0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "desc": "ふたりの毎日を、もっと近くに。",
     "url": "https://apps.apple.com/jp/app/pair-link-%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB%E3%82%A2%E3%83%97%E3%83%AA-%E8%A8%98%E5%BF%B5%E6%97%A5/id6760930119?uo=4",
     "releaseDate": "2026-03-28T07:00:00Z",
     "featured": true,
     "badgeText": "",
     "displayName": "Pair Link - カップルアプリ&記念日",
-    "subtitle": "カップルアプリ&記念日"
+    "subtitle": "カップルアプリ&記念日",
+    "keywords": "ぺありんく"
+  },
+  {
+    "id": "6846163425",
+    "name": "モンスターコロシアム 配合育成RPG",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/ff/ad/14ffad06-c6d4-8183-6bf4-6dcc26aa72c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "野生のモンスターを仲間にし、配合で特性を受け継ごう。自分で育てた4体で闘技場に挑むターン制RPG。",
+    "url": "https://apps.apple.com/jp/app/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B3%E3%83%AD%E3%82%B7%E3%82%A2%E3%83%A0-%E9%85%8D%E5%90%88%E8%82%B2%E6%88%90rpg/id6846163425?uo=4",
+    "releaseDate": "2026-12-13T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "モンスターコロシアム 配合育成RPG",
+    "subtitle": "モンスターを配合して育成するRPG",
+    "shortName": "モンスターコロシアム",
+    "keywords": "もんすたーころしあむ"
+  },
+  {
+    "id": "6845123989",
+    "name": "Planet Land - 島ぐらしスローライフ",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/5f/2e/d65f2e44-8c86-5eec-cd26-00663b09abd5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "釣りや畑仕事で集めた材料で料理や家具を作ろう。友達の島に遊びに行ったり、船でスポーツの島に出かけたりできます。",
+    "url": "https://apps.apple.com/jp/app/planet-land-%E5%B3%B6%E3%81%90%E3%82%89%E3%81%97%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%95/id6845123989?uo=4",
+    "releaseDate": "2026-12-09T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "Planet Land - 島ぐらしスローライフ",
+    "subtitle": "友達と暮らせる自分だけの島",
+    "multiplayer": {
+      "order": 0,
+      "title": "Planet Land - 島ぐらしスローライフ",
+      "playerCount": "最大8人",
+      "summary": "友達を島に招いて一緒に畑仕事。船で出かければ、スポーツ対戦や協力クッキングも。",
+      "modes": [
+        "coop",
+        "online",
+        "versus"
+      ],
+      "tags": [
+        {
+          "mode": "coop",
+          "label": "協力"
+        },
+        {
+          "mode": "online",
+          "label": "オンライン"
+        },
+        {
+          "mode": "versus",
+          "label": "対戦"
+        }
+      ]
+    },
+    "keywords": "ぷらねっとらんど"
+  },
+  {
+    "id": "6842546042",
+    "name": "どっちが運転!? - 2人乗り自転車",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/96/d1/3896d194-3d59-ade9-ea47-38b23fc45e05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "desc": "2人で同じ方向にハンドルを切れば急カーブ、逆に切ると直進。声を掛け合い、転ばずにどこまで走れるか挑戦！",
+    "url": "https://apps.apple.com/jp/app/%E3%81%A9%E3%81%A3%E3%81%A1%E3%81%8C%E9%81%8B%E8%BB%A2-2%E4%BA%BA%E4%B9%97%E3%82%8A%E8%87%AA%E8%BB%A2%E8%BB%8A/id6842546042?uo=4",
+    "releaseDate": "2026-12-07T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "どっちが運転!? - 2人乗り自転車",
+    "subtitle": "ふたりでハンドルを切る協力アクション",
+    "multiplayer": {
+      "order": 1,
+      "title": "どっちが運転!? - 2人乗り自転車",
+      "playerCount": "2人で協力",
+      "summary": "2人で1台の自転車を操作。途中で役割が入れ替わっても、息を合わせて障害物を避けよう。",
+      "modes": [
+        "coop",
+        "online"
+      ],
+      "tags": [
+        {
+          "mode": "coop",
+          "label": "協力"
+        },
+        {
+          "mode": "online",
+          "label": "オンライン"
+        }
+      ]
+    },
+    "keywords": "どっちがうんてん じてんしゃ"
+  },
+  {
+    "id": "6842811568",
+    "name": "クレプラ - クレーンゲーム練習シミュレーター",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/12/0b/62120bb2-3e24-4635-502d-8d1968203101/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "箱を少しずつ回して橋から落とす？ 揺れるリングをフックに掛ける？ 3Dのゲームセンターで何度でも試せます。",
+    "url": "https://apps.apple.com/jp/app/%E3%82%AF%E3%83%AC%E3%83%97%E3%83%A9-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/id6842811568?uo=4",
+    "releaseDate": "2026-12-06T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "クレプラ - クレーンゲーム練習シミュレーター",
+    "subtitle": "全11台で景品の取り方を練習"
+  },
+  {
+    "id": "6842537258",
+    "name": "My Mart - お店経営ゲーム",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/84/94/ff8494e2-799b-05be-66f7-4f033d7d9570/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "desc": "仕入れた商品に値段を付けてレジに立とう。麻辣湯のお店では、注文に合わせて麺をゆで、辛さを調節します。",
+    "url": "https://apps.apple.com/jp/app/my-mart-%E3%81%8A%E5%BA%97%E7%B5%8C%E5%96%B6%E3%82%B2%E3%83%BC%E3%83%A0/id6842537258?uo=4",
+    "releaseDate": "2026-12-06T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "My Mart - お店経営ゲーム",
+    "subtitle": "スーパーと麻辣湯専門店の店長体験",
+    "keywords": "まいまーと"
+  },
+  {
+    "id": "6840572913",
+    "name": "RALLY DUO - ふたりで走るラリー",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/b3/70/b1b370b0-7ac7-182e-d287-08f9c12ef8d0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "desc": "地図を見られるのは助手席の相棒だけ。急カーブやジャンプを声やボタンで伝え、制限時間内に次のゲートを目指そう。",
+    "url": "https://apps.apple.com/jp/app/rally-duo-%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%A7%E8%B5%B0%E3%82%8B%E3%83%A9%E3%83%AA%E3%83%BC/id6840572913?uo=4",
+    "releaseDate": "2026-11-30T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "RALLY DUO - ふたりで走るラリー",
+    "subtitle": "ドライバーとナビで挑む山道レース",
+    "multiplayer": {
+      "order": 2,
+      "title": "RALLY DUO - ふたりで走るラリー",
+      "playerCount": "2人で協力",
+      "summary": "地図を読むナビと車を操るドライバー。次のカーブを伝え合って山道を駆け抜けよう。",
+      "modes": [
+        "coop",
+        "online"
+      ],
+      "tags": [
+        {
+          "mode": "coop",
+          "label": "協力"
+        },
+        {
+          "mode": "online",
+          "label": "オンライン"
+        }
+      ]
+    },
+    "keywords": "らりーでゅお"
+  },
+  {
+    "id": "6839839560",
+    "name": "あたま365 - 毎日の脳トレ・頭の体操ゲーム",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/e0/9a/cae09a38-86dd-7575-8f83-2f450876d831/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "desc": "暗算や間違い探し、一筆書きなど全50種類。毎日出題される5つのゲームに挑戦し、スコアの変化をグラフで振り返れます。",
+    "url": "https://apps.apple.com/jp/app/%E3%81%82%E3%81%9F%E3%81%BE365-%E6%AF%8E%E6%97%A5%E3%81%AE%E8%84%B3%E3%83%88%E3%83%AC-%E9%A0%AD%E3%81%AE%E4%BD%93%E6%93%8D%E3%82%B2%E3%83%BC%E3%83%A0/id6839839560?uo=4",
+    "releaseDate": "2026-11-30T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "あたま365 - 毎日の脳トレ・頭の体操ゲーム",
+    "subtitle": "5分野のミニゲームを日替わりで"
+  },
+  {
+    "id": "6839495926",
+    "name": "Arcadia Lore",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/32/14/723214c5-a3b9-3d99-5457-3f5703c60499/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "技の名前をマイクに向かって唱え、仲間と巨大な脈獣に挑もう。声を出せないときは画面のボタンから技を選べます。",
+    "url": "https://apps.apple.com/jp/app/arcadia-lore/id6839495926?uo=4",
+    "releaseDate": "2026-11-28T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "Arcadia Lore",
+    "subtitle": "声で魔法を唱えるアクションRPG",
+    "multiplayer": {
+      "order": 3,
+      "title": "Arcadia Lore",
+      "playerCount": "協力は最大4人・対戦は1対1",
+      "summary": "役割を分け、声で技や魔法を繰り出して巨大な脈獣に挑もう。闘技場での対戦も。",
+      "modes": [
+        "coop",
+        "online",
+        "versus"
+      ],
+      "tags": [
+        {
+          "mode": "coop",
+          "label": "協力"
+        },
+        {
+          "mode": "online",
+          "label": "オンライン"
+        },
+        {
+          "mode": "versus",
+          "label": "対戦"
+        }
+      ]
+    },
+    "keywords": "あるかでぃあろあ"
+  },
+  {
+    "id": "6839659398",
+    "name": "BRIXRAID（ブリックスレイド）",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/f8/f9/6ff8f9b8-803b-e1f8-45ca-0a57bd3edfd6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "壁を積んで城を守るか、橋を架けて相手の裏に回るか。仲間と作戦を練り、相手のクリスタルを狙う3対3の攻城戦。",
+    "url": "https://apps.apple.com/jp/app/brixraid-%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%89/id6839659398?uo=4",
+    "releaseDate": "2026-11-28T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "BRIXRAID（ブリックスレイド）",
+    "subtitle": "ブロックで築く城とチーム戦",
+    "multiplayer": {
+      "order": 4,
+      "title": "BRIXRAID（ブリックスレイド）",
+      "playerCount": "3対3",
+      "summary": "ブロックを積んで城を強化。仲間と攻め役と守り役に分かれてクリスタルを奪い合おう。",
+      "modes": [
+        "coop",
+        "online",
+        "versus"
+      ],
+      "tags": [
+        {
+          "mode": "coop",
+          "label": "協力"
+        },
+        {
+          "mode": "online",
+          "label": "オンライン"
+        },
+        {
+          "mode": "versus",
+          "label": "対戦"
+        }
+      ]
+    },
+    "shortName": "BRIXRAID"
+  },
+  {
+    "id": "6836818591",
+    "name": "JOCKEY CIRCUIT - 競馬ゲーム",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/a8/68/22a86844-c7b8-3e79-1ba4-14dca86ca06e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "配合から調教まで手をかけた愛馬でレースへ。位置取りや追い出すタイミングを自分で決めて、G1制覇を目指そう。",
+    "url": "https://apps.apple.com/jp/app/jockey-circuit-%E7%AB%B6%E9%A6%AC%E3%82%B2%E3%83%BC%E3%83%A0/id6836818591?uo=4",
+    "releaseDate": "2026-11-24T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "JOCKEY CIRCUIT - 競馬ゲーム",
+    "subtitle": "牧場で育てた愛馬に自分で騎乗",
+    "multiplayer": {
+      "order": 5,
+      "title": "JOCKEY CIRCUIT - 競馬ゲーム",
+      "playerCount": "最大6人",
+      "summary": "友達と部屋コードで集まり、同じレースに出走。最後の直線で仕掛けるタイミングが勝負。",
+      "modes": [
+        "online",
+        "versus"
+      ],
+      "tags": [
+        {
+          "mode": "online",
+          "label": "オンライン"
+        },
+        {
+          "mode": "versus",
+          "label": "対戦"
+        }
+      ]
+    },
+    "keywords": "じょっきーさーきっと けいば"
+  },
+  {
+    "id": "6827417955",
+    "name": "わちゃぽ-友達とオンライン対戦パーティーゲーム",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/13/4b/15134b8e-f8dd-b632-54f1-517930e5c22c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "desc": "トランプ、人狼、お絵描き、クイズをひとつの部屋で。遊び終わったら同じメンバーですぐに次のゲームを選べます。",
+    "url": "https://apps.apple.com/jp/app/%E3%82%8F%E3%81%A1%E3%82%83%E3%81%BD-%E5%8F%8B%E9%81%94%E3%81%A8%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AF%BE%E6%88%A6%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0/id6827417955?uo=4",
+    "releaseDate": "2026-11-04T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "わちゃぽ-友達とオンライン対戦パーティーゲーム",
+    "subtitle": "通話しながら楽しめる40種類以上のゲーム",
+    "multiplayer": {
+      "order": 6,
+      "title": "わちゃぽ-友達とオンライン対戦パーティーゲーム",
+      "playerCount": "2〜4人",
+      "summary": "友達と通話しながらトランプや人狼で対戦。40種類以上から次のゲームを選ぼう。",
+      "modes": [
+        "online",
+        "versus"
+      ],
+      "tags": [
+        {
+          "mode": "online",
+          "label": "オンライン"
+        },
+        {
+          "mode": "versus",
+          "label": "対戦"
+        }
+      ]
+    },
+    "shortName": "わちゃぽ"
+  },
+  {
+    "id": "6826053291",
+    "name": "JUST LAND - リズムゲーム",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/8e/3c/478e3c0d-67b0-d041-4c79-b17ac615915b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "desc": "おもちをついたり、大なわを跳んだり。曲に合わせてタップやフリックを決め、みんなでタイミングをそろえよう。",
+    "url": "https://apps.apple.com/jp/app/just-land-%E3%83%AA%E3%82%BA%E3%83%A0%E3%82%B2%E3%83%BC%E3%83%A0/id6826053291?uo=4",
+    "releaseDate": "2026-10-27T07:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "JUST LAND - リズムゲーム",
+    "subtitle": "合図を聞き分けてリズムに乗ろう",
+    "multiplayer": {
+      "order": 7,
+      "title": "JUST LAND - リズムゲーム",
+      "playerCount": "最大4人",
+      "summary": "合図に合わせてタップやフリック。全員のタイミングをぴったり合わせてシンクロを狙おう。",
+      "modes": [
+        "coop",
+        "online"
+      ],
+      "tags": [
+        {
+          "mode": "coop",
+          "label": "協力"
+        },
+        {
+          "mode": "online",
+          "label": "オンライン"
+        }
+      ]
+    },
+    "keywords": "じゃすとらんど"
   },
   {
     "id": "6813588634",
@@ -239,14 +611,15 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/e2/90/d3e29059-1b3f-6704-561c-bae86c7ab295/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/66/f5/b266f550-5a7b-7718-c0c3-8d1ff7807d16/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "鉄棒でぐるぐる大車輪。手をはなすタイミングひとつでぶっ飛ぶ距離が決まる爽快ジャンプアクション。あなたはどこまでぶっ飛べる？",
     "url": "https://apps.apple.com/jp/app/%E3%81%B6%E3%81%A3%E3%81%A8%E3%81%B3%E5%A4%A7%E8%BB%8A%E8%BC%AA/id6813588634?uo=4",
     "releaseDate": "2026-10-14T07:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "ぶっとび大車輪",
-    "subtitle": "ゲームアプリ"
+    "subtitle": "鉄棒から飛び出して距離を競おう",
+    "keywords": "ぶっとびだいしゃりん"
   },
   {
     "id": "6821008397",
@@ -263,7 +636,7 @@
     "displayName": "らくがきアリーナ - お絵かきバトル",
     "subtitle": "お絵かきバトル",
     "multiplayer": {
-      "order": 13,
+      "order": 21,
       "title": "らくがきアリーナ - お絵かきバトル",
       "playerCount": "オンライン対戦",
       "summary": "描いた落書きがファイターに。合言葉で友達とのバトルも。",
@@ -289,7 +662,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/3f/92/843f92f1-d024-1129-502a-cf7b09366f3d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/90/85/45908504-d9fa-4812-7b90-5cb44c7675f8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "好きな「1文字」が、そのまま戦うコマになる。WordBladeは、文字の形で性能が決まる3Dコマバトルゲームです。",
     "url": "https://apps.apple.com/jp/app/wordblade-%E6%96%87%E5%AD%97%E3%81%A7%E6%88%A6%E3%81%86%E3%82%B3%E3%83%9E%E3%83%90%E3%83%88%E3%83%AB/id6819836440?uo=4",
     "releaseDate": "2026-10-07T07:00:00Z",
@@ -298,7 +671,7 @@
     "displayName": "WordBlade - 文字で戦うコマバトル",
     "subtitle": "文字で戦うコマバトル",
     "multiplayer": {
-      "order": 14,
+      "order": 22,
       "title": "WordBlade - 文字で戦うコマバトル",
       "playerCount": "1対1",
       "summary": "好きな一文字をコマにして戦う。部屋のコードで友達と勝負。",
@@ -316,7 +689,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "わーどぶれいど"
   },
   {
     "id": "6819507515",
@@ -324,16 +698,16 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/29/5a/f9295aff-6fb9-686f-d0db-01480ccec4d4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/c9/64/25c964db-ed94-e18c-1b67-554c76ff44b8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "ころころ、ぽよん。ふわふわの「パフ」をころがして、空と大地の冒険へ！",
     "url": "https://apps.apple.com/jp/app/puffbound-%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%A7%E5%8D%94%E5%8A%9B%E3%81%93%E3%82%8D%E3%81%93%E3%82%8D%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6819507515?uo=4",
     "releaseDate": "2026-10-07T07:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "Puffbound ふたりで協力ころころアクション",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "ふたりで協力ころころアクション",
     "multiplayer": {
-      "order": 0,
+      "order": 8,
       "title": "Puffbound ふたりで協力ころころアクション",
       "playerCount": "2人で協力",
       "summary": "まんまるのパフを転がし、投げ合いながら仕掛けを解く物理アクション。",
@@ -351,7 +725,9 @@
           "label": "オンライン"
         }
       ]
-    }
+    },
+    "shortName": "Puffbound",
+    "keywords": "ぱふばうんど"
   },
   {
     "id": "6817883757",
@@ -359,7 +735,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/10/3c/19103cbb-44b4-a77e-f18d-b21a5fdc223d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/63/78/f16378d3-5809-ab67-3a9e-3823cc00783b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "注文が止まらない！小さな厨房を、手際と段取りで回しきれ。",
     "url": "https://apps.apple.com/jp/app/cook-panic-%E5%8D%94%E5%8A%9B%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6817883757?uo=4",
     "releaseDate": "2026-10-01T07:00:00Z",
@@ -368,7 +744,7 @@
     "displayName": "Cook Panic - 協力クッキングアクション",
     "subtitle": "協力クッキングアクション",
     "multiplayer": {
-      "order": 1,
+      "order": 9,
       "title": "Cook Panic - 協力クッキングアクション",
       "playerCount": "2人で協力",
       "summary": "食材の準備と調理を分担。ふたりで厨房を切り盛りするアクション。",
@@ -386,7 +762,8 @@
           "label": "オンライン"
         }
       ]
-    }
+    },
+    "keywords": "くっくぱにっく"
   },
   {
     "id": "6802408989",
@@ -401,9 +778,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "ぷにまじ",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "同じ数字をくっつけるパズル",
     "multiplayer": {
-      "order": 17,
+      "order": 25,
       "title": "ぷにまじ",
       "playerCount": "オンライン対戦",
       "summary": "数字のかたまりを弾いて合体。合言葉で友達と対戦。",
@@ -438,7 +815,7 @@
     "displayName": "星の旅人 - 空を飛ぶ協力アドベンチャー",
     "subtitle": "空を飛ぶ協力アドベンチャー",
     "multiplayer": {
-      "order": 2,
+      "order": 10,
       "title": "星の旅人 - 空を飛ぶ協力アドベンチャー",
       "playerCount": "2〜4人",
       "summary": "空の島々を巡り、仲間とクリスタルを集めて星の門をひらく冒険。",
@@ -456,7 +833,8 @@
           "label": "オンライン"
         }
       ]
-    }
+    },
+    "keywords": "ほしのたびびと"
   },
   {
     "id": "6814723060",
@@ -473,7 +851,7 @@
     "displayName": "Over3 - 三目並べ",
     "subtitle": "三目並べ",
     "multiplayer": {
-      "order": 15,
+      "order": 23,
       "title": "Over3 - 三目並べ",
       "playerCount": "1対1",
       "summary": "大きさの違う駒をかぶせて読み合う、進化した三目並べ。",
@@ -491,7 +869,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "おーばーすりー"
   },
   {
     "id": "6814103261",
@@ -499,7 +878,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/d2/1a/61d21a60-9293-a802-a078-7a2d811f335b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/95/59/70955955-cf17-5c85-480e-c499e73419e7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "一本のロープで、ふたりはつながっている。",
     "url": "https://apps.apple.com/jp/app/tether-up-%E3%83%AD%E3%83%BC%E3%83%97%E3%81%A7%E7%99%BB%E3%82%8B%E5%8D%94%E5%8A%9B%E3%82%B2%E3%83%BC%E3%83%A0/id6814103261?uo=4",
     "releaseDate": "2026-09-21T07:00:00Z",
@@ -508,7 +887,7 @@
     "displayName": "Tether Up! - ロープで登る協力ゲーム",
     "subtitle": "ロープで登る協力ゲーム",
     "multiplayer": {
-      "order": 3,
+      "order": 11,
       "title": "Tether Up! - ロープで登る協力ゲーム",
       "playerCount": "2人で協力",
       "summary": "一本のロープでつながった相棒と、息を合わせて高みを目指す。",
@@ -528,7 +907,8 @@
       ]
     },
     "officialUrl": "https://tether-up.pages.dev/",
-    "androidTestUrl": "https://tether-up.pages.dev/android/"
+    "androidTestUrl": "https://tether-up.pages.dev/android/",
+    "keywords": "てざーあっぷ"
   },
   {
     "id": "6813950923",
@@ -545,7 +925,7 @@
     "displayName": "BLASTLOOP - ふっとばし対戦アクション",
     "subtitle": "ふっとばし対戦アクション",
     "multiplayer": {
-      "order": 11,
+      "order": 19,
       "title": "BLASTLOOP - ふっとばし対戦アクション",
       "playerCount": "2〜4人",
       "summary": "撃って、ためて、場外へ吹き飛ばす。短いラウンドで盛り上がる対戦アクション。",
@@ -563,7 +943,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "ぶらすとるーぷ"
   },
   {
     "id": "6812982525",
@@ -580,7 +961,7 @@
     "displayName": "VoiceFight - 声でバトル",
     "subtitle": "声でバトル",
     "multiplayer": {
-      "order": 16,
+      "order": 24,
       "title": "VoiceFight - 声でバトル",
       "playerCount": "1対1",
       "summary": "声を使ったミッションで勝負。離れた友達ともリアルタイム対戦。",
@@ -598,7 +979,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "ぼいすふぁいと"
   },
   {
     "id": "6810709252",
@@ -606,14 +988,14 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/e7/9b/c0e79b52-10b4-9d74-c61c-793b41ccd8f8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/30/f2/3030f207-c25d-2089-4f47-0bf73c2ef61d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "好きな曲を、そのまま音ゲーに。",
     "url": "https://apps.apple.com/jp/app/rhyve/id6810709252?uo=4",
     "releaseDate": "2026-09-16T07:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "RHYVE",
-    "subtitle": "ゲームアプリ"
+    "subtitle": "好きな曲で遊べるリズムゲーム"
   },
   {
     "id": "6810112717",
@@ -630,7 +1012,7 @@
     "displayName": "Kokodoko - 現在地を当てろ",
     "subtitle": "現在地を当てろ",
     "multiplayer": {
-      "order": 12,
+      "order": 20,
       "title": "Kokodoko - 現在地を当てろ",
       "playerCount": "2〜8人",
       "summary": "景色の手がかりから現在地を推理。友達とスコアを競う。",
@@ -648,7 +1030,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "ここどこ"
   },
   {
     "id": "6809690587",
@@ -678,7 +1061,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Tikemy - ライブ記録＆チケット管理",
-    "subtitle": "ライブ記録＆チケット管理"
+    "subtitle": "ライブ記録＆チケット管理",
+    "keywords": "ちけみー"
   },
   {
     "id": "6803606019",
@@ -708,7 +1092,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Anytalk - 翻訳キーボード",
-    "subtitle": "翻訳キーボード"
+    "subtitle": "翻訳キーボード",
+    "keywords": "えにーとーく"
   },
   {
     "id": "6803428334",
@@ -723,7 +1108,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Brain Arrows",
-    "subtitle": "ゲームアプリ"
+    "subtitle": "矢印を盤面から脱出させよう",
+    "keywords": "ぶれいんあろーず"
   },
   {
     "id": "6808136574",
@@ -738,7 +1124,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "SLIP - 家計簿",
-    "subtitle": "家計簿"
+    "subtitle": "家計簿",
+    "keywords": "すりっぷ かけいぼ"
   },
   {
     "id": "6805353870",
@@ -753,7 +1140,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Numfit - 数字ぴったりパズル",
-    "subtitle": "数字ぴったりパズル"
+    "subtitle": "数字ぴったりパズル",
+    "keywords": "なんばー なむふぃっと"
   },
   {
     "id": "6787609279",
@@ -761,7 +1149,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/51/15/a35115fd-b6ec-9716-59cd-90d36a740855/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/2f/c0/162fc0fc-6bd8-98c1-c9df-8ea5e736e98e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "Hide in Artは、絵画の中にキャラクターを隠して遊ぶオンラインかくれんぼゲームです。",
     "url": "https://apps.apple.com/jp/app/hide-in-art-%E3%81%8B%E3%81%8F%E3%82%8C%E3%82%93%E3%81%BC/id6787609279?uo=4",
     "releaseDate": "2026-07-07T07:00:00Z",
@@ -770,7 +1158,7 @@
     "displayName": "Hide in Art - かくれんぼ",
     "subtitle": "かくれんぼ",
     "multiplayer": {
-      "order": 18,
+      "order": 26,
       "title": "Hide in Art - かくれんぼ",
       "playerCount": "オンライン対戦",
       "summary": "絵画に隠れる側と見つける側に分かれて遊ぶかくれんぼ。",
@@ -788,7 +1176,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "はいどいんあーと"
   },
   {
     "id": "6792991286",
@@ -803,9 +1192,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Fit In",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "迫る壁のすき間をすり抜けよう",
     "multiplayer": {
-      "order": 5,
+      "order": 13,
       "title": "Fit In",
       "playerCount": "協力・対戦",
       "summary": "迫る壁をかわすアクション。友達とのオンライン対戦や協力プレイに対応。",
@@ -828,7 +1217,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "ふぃっといん"
   },
   {
     "id": "6790022776",
@@ -836,7 +1226,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/47/b0/b247b0c5-8d11-d951-2eee-84a8801a5c6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/31/1b/fc311bee-9841-8417-72e3-2626c2866cc2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "シャトルが唸る。指先一つで、コートが戦場に変わる。",
     "url": "https://apps.apple.com/jp/app/%E3%83%90%E3%83%89%E3%82%B9%E3%83%9E-%E3%83%90%E3%83%89%E3%83%9F%E3%83%B3%E3%83%88%E3%83%B3%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AF%BE%E6%88%A6/id6790022776?uo=4",
     "releaseDate": "2026-07-13T07:00:00Z",
@@ -845,7 +1235,7 @@
     "displayName": "バドスマ - バドミントンオンライン対戦",
     "subtitle": "バドミントンオンライン対戦",
     "multiplayer": {
-      "order": 19,
+      "order": 27,
       "title": "バドスマ - バドミントンオンライン対戦",
       "playerCount": "オンライン対戦",
       "summary": "シャトルを打ち合う駆け引き。Game Centerで友達と対戦。",
@@ -871,7 +1261,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/67/30/ed673035-e7b8-39eb-34b6-8c9dc98c9b99/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/77/0d/b5770d15-b200-d2d7-19c7-120df9ebbf24/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "オンラインで世界中の人とまたはスマホ1台で友達と、みんなでワイワイ盛り上がるお絵描きパーティーゲーム「オエカキング」!",
     "url": "https://apps.apple.com/jp/app/%E3%82%AA%E3%82%A8%E3%82%AB%E3%82%AD%E3%83%B3%E3%82%B0-%E3%81%8A%E7%B5%B5%E6%8F%8F%E3%81%8D%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0/id6790299876?uo=4",
     "releaseDate": "2026-07-15T07:00:00Z",
@@ -880,7 +1270,7 @@
     "displayName": "オエカキング - お絵描きパーティーゲーム",
     "subtitle": "お絵描きパーティーゲーム",
     "multiplayer": {
-      "order": 7,
+      "order": 15,
       "title": "オエカキング - お絵描きパーティーゲーム",
       "playerCount": "2〜8人",
       "summary": "お題の絵を描いて投票。協力イラストではふたりで一枚を完成させる。",
@@ -916,7 +1306,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/d3/3d/c4d33d09-f1fe-3583-0510-50d06b623dc4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/46/31/984631a9-ce33-f41b-4aa2-65b0b04caa2e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "みんなが知ってる「鬼ごっこ」を、そのまま3Dゲームになりました。",
     "url": "https://apps.apple.com/jp/app/%E3%82%AA%E3%83%8B%E3%83%A9%E3%83%B3-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%8A%E3%81%AB%E3%81%94%E3%81%A3%E3%81%93/id6790093033?uo=4",
     "releaseDate": "2026-07-15T07:00:00Z",
@@ -925,7 +1315,7 @@
     "displayName": "オニラン！ - オンラインおにごっこ",
     "subtitle": "オンラインおにごっこ",
     "multiplayer": {
-      "order": 20,
+      "order": 28,
       "title": "オニラン！ - オンラインおにごっこ",
       "playerCount": "オンライン対戦",
       "summary": "逃げる4人と鬼1人の3D鬼ごっこ。友達とリアルタイムで遊べる。",
@@ -951,16 +1341,16 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/45/fc/c645fc52-3d30-fb1a-3924-5f38b3103bbb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/5b/19/c05b19b4-f06f-cc21-e191-1ac03aeff013/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "自分に割り当てられたNGワードを、絶対に言ってはいけない――。",
     "url": "https://apps.apple.com/jp/app/ng%E3%83%AF%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3/id6788844104?uo=4",
     "releaseDate": "2026-07-09T07:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "NGワードゲームオンライン",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "禁句を避けて会話する心理戦",
     "multiplayer": {
-      "order": 21,
+      "order": 29,
       "title": "NGワードゲームオンライン",
       "playerCount": "オンライン対戦",
       "summary": "自分のNGワードを言わないように会話するトークゲーム。",
@@ -978,7 +1368,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "えぬじーわーど"
   },
   {
     "id": "6792534049",
@@ -986,7 +1377,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/79/1f/45791f30-25b1-2955-cac9-4f54ee204982/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/9f/55/1c9f5515-d889-95fb-d02d-ec3c17805123/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "塗って、塗って、塗りまくれ！",
     "url": "https://apps.apple.com/jp/app/paint-wars-%E9%99%A3%E5%8F%96%E3%82%8A%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0/id6792534049?uo=4",
     "releaseDate": "2026-07-23T07:00:00Z",
@@ -995,7 +1386,7 @@
     "displayName": "Paint Wars - 陣取りシューティング",
     "subtitle": "陣取りシューティング",
     "multiplayer": {
-      "order": 22,
+      "order": 30,
       "title": "Paint Wars - 陣取りシューティング",
       "playerCount": "オンライン対戦",
       "summary": "フィールドを塗り合い、陣地の広さを競うシューティング。",
@@ -1013,7 +1404,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "ぺいんとうぉーず"
   },
   {
     "id": "6796584529",
@@ -1021,7 +1413,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/07/07/510707f2-ec8e-922d-278b-5a4b34d64927/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/23/81/4f2381bf-a448-9f50-b0ea-19f8553b23c8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "知っているだけでは勝てない。",
     "url": "https://apps.apple.com/jp/app/%E5%B8%B8%E8%AD%98%E7%8E%8B-%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E6%97%A9%E6%8A%BC%E3%81%97%E3%82%AF%E3%82%A4%E3%82%BA/id6796584529?uo=4",
     "releaseDate": "2026-08-04T07:00:00Z",
@@ -1030,7 +1422,7 @@
     "displayName": "常識王 - みんなで早押しクイズ",
     "subtitle": "みんなで早押しクイズ",
     "multiplayer": {
-      "order": 8,
+      "order": 16,
       "title": "常識王 - みんなで早押しクイズ",
       "playerCount": "1台で最大4人",
       "summary": "4択クイズを早押し。家族や友達と同じ画面でも対戦できる。",
@@ -1053,7 +1445,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "じょうしきおう"
   },
   {
     "id": "6797785324",
@@ -1061,7 +1454,7 @@
     "category": "utility",
     "categoryName": "ツール",
     "tag": "エンタメ",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/66/e1/6466e188-91ad-0dd6-4178-899825360b90/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/08/87/2e0887c9-6227-f48b-94fe-901a9a306871/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "会話の「何を話そう？」を即座に解決！",
     "url": "https://apps.apple.com/jp/app/%E3%83%88%E3%83%BC%E3%82%AF%E3%83%9D%E3%83%83%E3%83%89-%E8%A9%B1%E9%A1%8C%E6%8F%90%E4%BE%9B-%E7%A9%B6%E6%A5%B5%E3%81%AE2%E6%8A%9E/id6797785324?uo=4",
     "releaseDate": "2026-08-13T07:00:00Z",
@@ -1083,9 +1476,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Gun Battle",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "反動で動く対戦アクション",
     "multiplayer": {
-      "order": 23,
+      "order": 31,
       "title": "Gun Battle",
       "playerCount": "1対1",
       "summary": "射撃の反動を使って立ち回る、手に汗握る1対1バトル。",
@@ -1103,7 +1496,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "がんばとる"
   },
   {
     "id": "6790869389",
@@ -1111,7 +1505,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/da/87/61da8770-12a1-9848-a098-ea4e9fea5b6c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/25/45/93254536-bc8c-7780-3365-83c2caacf908/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "みんなが知っている定番トランプゲームをこれ1本で。",
     "url": "https://apps.apple.com/jp/app/cardparty-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97%E3%82%B2%E3%83%BC%E3%83%A0%E9%9B%86/id6790869389?uo=4",
     "releaseDate": "2026-07-16T07:00:00Z",
@@ -1120,7 +1514,7 @@
     "displayName": "CardParty - オンライントランプゲーム集",
     "subtitle": "オンライントランプゲーム集",
     "multiplayer": {
-      "order": 24,
+      "order": 32,
       "title": "CardParty - オンライントランプゲーム集",
       "playerCount": "オンライン対戦",
       "summary": "大富豪などの定番トランプをオンラインでリアルタイム対戦。",
@@ -1138,7 +1532,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "かーどぱーてぃー"
   },
   {
     "id": "6787207053",
@@ -1155,7 +1550,7 @@
     "displayName": "Wall Tactics 3D - オンライン対戦",
     "subtitle": "オンライン対戦",
     "multiplayer": {
-      "order": 25,
+      "order": 33,
       "title": "Wall Tactics 3D - オンライン対戦",
       "playerCount": "オンライン対戦",
       "summary": "壁を置いて相手の道をふさぐ、頭脳戦のボードゲーム。",
@@ -1173,7 +1568,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "うぉーるたくてぃくす"
   },
   {
     "id": "6787031419",
@@ -1190,7 +1586,7 @@
     "displayName": "PullBall - 引っ張りサッカー対戦",
     "subtitle": "引っ張りサッカー対戦",
     "multiplayer": {
-      "order": 26,
+      "order": 34,
       "title": "PullBall - 引っ張りサッカー対戦",
       "playerCount": "1対1",
       "summary": "指で引っ張って離してシュート。リアルタイムのサッカー対戦。",
@@ -1208,7 +1604,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "ぷるぼーる"
   },
   {
     "id": "6775161970",
@@ -1216,14 +1613,15 @@
     "category": "photo",
     "categoryName": "写真・音楽",
     "tag": "写真・ビデオ",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/6e/73/ec6e7309-1acb-058b-27f1-fc92f73a5566/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/1a/5d/8a1a5d3c-155e-cf0c-3ff2-e60d9e76154c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
     "desc": "FilmShot は、下に引っ張るとダイナミックアイランドからカメラが立ち上がる、フィルムカメラ風の撮影アプリです。",
     "url": "https://apps.apple.com/jp/app/filmshot/id6775161970?uo=4",
     "releaseDate": "2026-06-01T07:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "FilmShot",
-    "subtitle": "写真・ビデオアプリ"
+    "subtitle": "フィルムカメラ風に写真を撮影",
+    "keywords": "ふぃるむしょっと"
   },
   {
     "id": "6756016996",
@@ -1238,9 +1636,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "ブロックグリッド 81 (BlockGrid 81)",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "9×9のブロックパズル",
     "multiplayer": {
-      "order": 27,
+      "order": 35,
       "title": "ブロックグリッド 81 (BlockGrid 81)",
       "playerCount": "オンライン対戦",
       "summary": "同じ順番のブロックを積み、配置と判断力でスコアを競う。",
@@ -1258,7 +1656,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "shortName": "ブロックグリッド 81"
   },
   {
     "id": "6797199975",
@@ -1266,7 +1665,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/95/9d/21959d8f-bffb-902d-0d1f-a62581658b8d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/51/c9/dd51c92c-6b92-7827-9503-fa8ef478dcd9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "アイスクリーム」を、カタカナを使わずに説明できますか？",
     "url": "https://apps.apple.com/jp/app/%E8%A8%80%E8%91%89%E3%81%AE%E9%81%94%E4%BA%BA-%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A%E7%A6%81%E6%AD%A2%E3%81%AE%E3%83%AF%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0/id6797199975?uo=4",
     "releaseDate": "2026-08-06T07:00:00Z",
@@ -1275,15 +1674,20 @@
     "displayName": "言葉の達人 - カタカナ禁止のワードゲーム",
     "subtitle": "カタカナ禁止のワードゲーム",
     "multiplayer": {
-      "order": 28,
+      "order": 36,
       "title": "言葉の達人 - カタカナ禁止のワードゲーム",
-      "playerCount": "2〜4人",
+      "playerCount": "1台で2〜8人・オンライン2〜4人",
       "summary": "カタカナ語をカタカナなしで説明。離れた友達とワードゲーム。",
       "modes": [
+        "local",
         "online",
         "versus"
       ],
       "tags": [
+        {
+          "mode": "local",
+          "label": "1台で"
+        },
         {
           "mode": "online",
           "label": "オンライン"
@@ -1293,7 +1697,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "ことばのたつじん"
   },
   {
     "id": "6798262988",
@@ -1301,16 +1706,16 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/42/bf/6342bfe6-a40f-e86b-6c04-1d76b4cef7a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/b0/ce/ecb0ceac-c28b-3736-21da-0a6a14f95e16/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "＼無限にタップして世界一を目指すだけ／",
     "url": "https://apps.apple.com/jp/app/%E7%84%A1%E9%99%90%E3%81%AB%E3%82%BF%E3%83%83%E3%83%97%E3%81%97%E3%81%A6%E4%B8%96%E7%95%8C%E4%B8%80%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E3%81%A0%E3%81%91%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0/id6798262988?uo=4",
     "releaseDate": "2026-08-13T07:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "無限にタップして世界一を目指すだけのゲーム",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "タップ数を競うオンライン対戦",
     "multiplayer": {
-      "order": 29,
+      "order": 37,
       "title": "無限にタップして世界一を目指すだけのゲーム",
       "playerCount": "オンライン対戦",
       "summary": "ひたすらタップして記録を競う、オンライン連打バトル。",
@@ -1328,7 +1733,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "むげんにたっぷ"
   },
   {
     "id": "6758785579",
@@ -1336,14 +1742,15 @@
     "category": "utility",
     "categoryName": "ツール",
     "tag": "デザイン",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/1b/a5/d61ba5db-51e9-cd29-866b-90f4d6932fa5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/90/d5/e790d5fe-8652-08c4-0b82-7eaa6e52820e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "推しに想いを届けたい、すべてのファンへ。",
     "url": "https://apps.apple.com/jp/app/%E3%81%86%E3%81%A1%E3%82%8F%E6%96%87%E5%AD%97%E4%BD%9C%E6%88%90%E3%82%A2%E3%83%97%E3%83%AA-%E6%8E%A8%E3%81%97%E6%B4%BB%E3%83%95%E3%82%A1%E3%83%B3%E3%82%B5%E3%81%86%E3%81%A1%E3%82%8F/id6758785579?uo=4",
     "releaseDate": "2026-02-10T08:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "うちわ文字作成アプリ - 推し活ファンサうちわ",
-    "subtitle": "推し活ファンサうちわ"
+    "subtitle": "推し活ファンサうちわ",
+    "keywords": "うちわもじ"
   },
   {
     "id": "6759998494",
@@ -1351,7 +1758,7 @@
     "category": "utility",
     "categoryName": "ツール",
     "tag": "デザイン",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/13/e6/5c13e641-c1cf-522d-9a88-a73252e5dfb1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/c9/a1/e9c9a14c-bcbc-2e73-094f-667a07dd64cb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "「らくらくスタンプ」は、AIを使って自分だけのオリジナルスタンプを簡単に作成できるアプリです。",
     "url": "https://apps.apple.com/jp/app/%E3%82%89%E3%81%8F%E3%82%89%E3%81%8F%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%82%92%E4%BD%9C%E6%88%90/id6759998494?uo=4",
     "releaseDate": "2026-03-06T08:00:00Z",
@@ -1381,16 +1788,16 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/00/5b/3b005b7f-8afa-a2cb-0770-4eec7082cc64/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/36/2d/30362d42-73c7-86c9-97c5-b7e9afcd0724/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "desc": "言葉のズレを見抜けるか。",
     "url": "https://apps.apple.com/jp/app/%E3%81%BF%E3%82%93%E3%81%AAde%E3%83%AF%E3%83%BC%E3%83%89%E4%BA%BA%E7%8B%BC/id6788681607?uo=4",
     "releaseDate": "2026-07-08T07:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "みんなdeワード人狼",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "会話に隠れた言葉のズレを探そう",
     "multiplayer": {
-      "order": 9,
+      "order": 17,
       "title": "みんなdeワード人狼",
       "playerCount": "3〜8人",
       "summary": "言葉のズレから人狼を探す会話ゲーム。端末を回して遊ぶこともできる。",
@@ -1413,7 +1820,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "みんなでわーどじんろう 人狼"
   },
   {
     "id": "6791228402",
@@ -1428,9 +1836,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "ヒット&ブロー 数当てバトル",
-    "subtitle": "ゲームアプリ",
+    "subtitle": "4桁の数字を推理して対戦",
     "multiplayer": {
-      "order": 30,
+      "order": 38,
       "title": "ヒット&ブロー 数当てバトル",
       "playerCount": "オンライン対戦",
       "summary": "4桁の数字をヒントから推理。友達との読み合いも楽しめる。",
@@ -1448,7 +1856,9 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "shortName": "ヒット&ブロー",
+    "keywords": "ひっとあんどぶろー"
   },
   {
     "id": "6759478035",
@@ -1463,7 +1873,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "自宅30日フィットネス - ダイエット・筋トレ",
-    "subtitle": "ダイエット・筋トレ"
+    "subtitle": "ダイエット・筋トレ",
+    "keywords": "じたく きんとれ"
   },
   {
     "id": "6759596653",
@@ -1478,7 +1889,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Growbit - 習慣と継続",
-    "subtitle": "習慣と継続"
+    "subtitle": "習慣と継続",
+    "keywords": "ぐろーびっと"
   },
   {
     "id": "6758110297",
@@ -1516,14 +1928,15 @@
     "category": "productivity",
     "categoryName": "仕事効率化・学習",
     "tag": "ブック・執筆",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/f7/7e/29f77eb8-e4d4-c6b3-b951-71188e3145ed/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/e0/25/8de025ec-e6d5-f33a-10fe-5217f5a618a8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
     "desc": "「Nobema（ノベマ）」は、AIを活用して、誰でも簡単に小説や漫画を作成できるアプリです。",
     "url": "https://apps.apple.com/jp/app/nobema-ai%E5%B0%8F%E8%AA%AC-%E6%BC%AB%E7%94%BB%E4%BD%9C%E6%88%90-%E5%9F%B7%E7%AD%86%E6%94%AF%E6%8F%B4/id6780469010?uo=4",
     "releaseDate": "2026-06-17T07:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "Nobema - AI小説・漫画作成＆執筆支援",
-    "subtitle": "AI小説・漫画作成＆執筆支援"
+    "subtitle": "AI小説・漫画作成＆執筆支援",
+    "keywords": "のべま"
   },
   {
     "id": "6756256063",
@@ -1561,14 +1974,15 @@
     "category": "lifestyle",
     "categoryName": "ライフスタイル・健康",
     "tag": "ヘルスケア",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/e2/b4/0be2b41f-3144-34ea-a61c-9ce4db5b0aa2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/6b/fd/e66bfde9-8e13-0bc2-31de-87716bd199fd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "食事の写真を撮るだけで、面倒なカロリー計算はAIにおまかせ。",
     "url": "https://apps.apple.com/jp/app/%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88-%E3%82%AB%E3%83%AD%E3%83%AA%E3%83%BC-%E6%A0%84%E9%A4%8A%E7%B4%A0-%E9%A3%9F%E4%BA%8B%E4%BD%93%E9%87%8D%E8%A8%98%E9%8C%B2-%E3%81%B1%E3%83%BC%E3%81%9D%E3%81%AA/id6755952836?uo=4",
     "releaseDate": "2025-12-09T08:00:00Z",
     "featured": false,
     "badgeText": "おすすめ",
     "displayName": "ダイエット&カロリー&栄養素&食事体重記録 - ぱーそな",
-    "subtitle": "ぱーそな"
+    "subtitle": "食事・カロリー・体重を記録",
+    "shortName": "ぱーそな"
   },
   {
     "id": "6802207073",
@@ -1576,16 +1990,16 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/dd/c0/a3ddc0b7-2f3f-b7ba-e636-54689071384d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/c1/4e/e4c14ec2-26d2-69d0-7e5c-61d2110621b9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "ブロックでできたワームを操って、他のワームからブロックを奪い取る3分間の対戦ゲームです。",
     "url": "https://apps.apple.com/jp/app/voxelworms-io-%E3%83%9C%E3%82%AF%E3%82%BB%E3%83%AB%E3%83%AF%E3%83%BC%E3%83%A0%E3%82%BA/id6802207073?uo=4",
     "releaseDate": "2026-08-24T07:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "Voxelworms.io - ボクセルワームズ",
-    "subtitle": "ボクセルワームズ",
+    "subtitle": "ブロックを奪い合うワーム対戦",
     "multiplayer": {
-      "order": 31,
+      "order": 39,
       "title": "Voxelworms.io - ボクセルワームズ",
       "playerCount": "最大8人",
       "summary": "ブロックを奪い合い、3分間を生き残るワーム対戦。",
@@ -1603,7 +2017,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "ぼくせるわーむず"
   },
   {
     "id": "6761262726",
@@ -1618,7 +2033,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Uta AI - 音楽生成・作詞作曲",
-    "subtitle": "音楽生成・作詞作曲"
+    "subtitle": "音楽生成・作詞作曲",
+    "keywords": "うたえーあい"
   },
   {
     "id": "6789867744",
@@ -1626,7 +2042,7 @@
     "category": "lifestyle",
     "categoryName": "ライフスタイル・健康",
     "tag": "ヘルスケア",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/ee/4b/6dee4b1c-66c7-63b2-bc48-fc81125df668/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/9b/05/869b0567-bdba-3ad1-351a-07db0139187d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "「うんこログ」は、毎日の排便・排尿の記録を通じて、からだの調子をやさしく見える化するシンプルな記録アプリです。",
     "url": "https://apps.apple.com/jp/app/%E3%81%86%E3%82%93%E3%81%93%E3%83%AD%E3%82%B0-%E6%8E%92%E4%BE%BF-%E6%8E%92%E5%B0%BF%E8%A8%98%E9%8C%B2/id6789867744?uo=4",
     "releaseDate": "2026-07-13T07:00:00Z",
@@ -1648,7 +2064,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "思い出マップ - 旅の記録",
-    "subtitle": "旅の記録"
+    "subtitle": "旅の記録",
+    "keywords": "おもいでまっぷ"
   },
   {
     "id": "6755767853",
@@ -1663,7 +2080,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "筋トレ記録メモ - 筋トレ&ダイエット記録",
-    "subtitle": "筋トレ&ダイエット記録"
+    "subtitle": "筋トレ&ダイエット記録",
+    "keywords": "きんとれきろくめも"
   },
   {
     "id": "6797517642",
@@ -1671,7 +2089,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b2/9f/85b29f5e-40a5-39f1-7486-e357a470a82d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/dd/52/10dd52b4-da31-1ed5-5538-a9ac845adbd5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "お題に対して、いちばん面白い一言を出した人が勝ち。",
     "url": "https://apps.apple.com/jp/app/%E5%A4%A7%E5%96%9C%E5%88%A9%E3%82%AD%E3%83%B3%E3%82%B0-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AF%BE%E6%88%A6/id6797517642?uo=4",
     "releaseDate": "2026-08-13T07:00:00Z",
@@ -1680,15 +2098,20 @@
     "displayName": "大喜利キング - オンライン対戦",
     "subtitle": "オンライン対戦",
     "multiplayer": {
-      "order": 32,
+      "order": 40,
       "title": "大喜利キング - オンライン対戦",
-      "playerCount": "2〜4人",
+      "playerCount": "1台で2〜8人・オンライン2〜4人",
       "summary": "お題に一言で回答し、いちばん面白い答えを競う大喜利。",
       "modes": [
+        "local",
         "online",
         "versus"
       ],
       "tags": [
+        {
+          "mode": "local",
+          "label": "1台で"
+        },
         {
           "mode": "online",
           "label": "オンライン"
@@ -1698,7 +2121,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "おおぎりきんぐ"
   },
   {
     "id": "6756239266",
@@ -1713,7 +2137,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "LEDバナー - 流れる文字",
-    "subtitle": "流れる文字"
+    "subtitle": "流れる文字",
+    "keywords": "えるいーでぃーばなー"
   },
   {
     "id": "6777297738",
@@ -1728,7 +2153,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "らくらくモザイク- 自動モザイク＆ぼかしペン",
-    "subtitle": "写真・ビデオアプリ"
+    "subtitle": "自動モザイク＆ぼかしペン",
+    "shortName": "らくらくモザイク"
   },
   {
     "id": "6757497292",
@@ -1743,7 +2169,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "韓国語学習&ハングル&単語&文法 - Pinco",
-    "subtitle": "Pinco"
+    "subtitle": "韓国語の単語と文法を学習",
+    "shortName": "Pinco",
+    "keywords": "ぴんこ かんこくご"
   },
   {
     "id": "6757838905",
@@ -1758,7 +2186,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "TimeShare－カレンダー共有＆日程調整",
-    "subtitle": "仕事効率化アプリ"
+    "subtitle": "カレンダー共有＆日程調整",
+    "shortName": "TimeShare",
+    "keywords": "たいむしぇあ"
   },
   {
     "id": "6761208439",
@@ -1773,7 +2203,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "BACHIT- 最強の目覚ましアラームアプリ",
-    "subtitle": "ライフスタイルアプリ"
+    "subtitle": "二度寝を防ぐ目覚ましアラーム",
+    "shortName": "BACHIT",
+    "keywords": "ばちっと めざまし"
   },
   {
     "id": "6757193391",
@@ -1788,7 +2220,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "ClipCut - 写真&動画編集アプリ",
-    "subtitle": "写真&動画編集アプリ"
+    "subtitle": "写真&動画編集アプリ",
+    "keywords": "くりっぷかっと"
   },
   {
     "id": "6758297903",
@@ -1803,7 +2236,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "タップde継続- 習慣化・継続・記録",
-    "subtitle": "ヘルスケアアプリ"
+    "subtitle": "タップで習慣を記録",
+    "shortName": "タップde継続",
+    "keywords": "たっぷでけいぞく"
   },
   {
     "id": "6759275095",
@@ -1818,7 +2253,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "コピペ帳 ウィジェットでコピー＆ペースト",
-    "subtitle": "ツールアプリ"
+    "subtitle": "ウィジェットでコピー＆ペースト",
+    "shortName": "コピペ帳",
+    "keywords": "こぴぺちょう"
   },
   {
     "id": "6756067517",
@@ -1826,14 +2263,15 @@
     "category": "utility",
     "categoryName": "ツール",
     "tag": "旅行・おでかけ",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/ec/c6/06ecc6b1-3375-5bc9-3506-12f9e62079ae/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/e8/ef/13e8efb4-a8f9-a9eb-d5d5-cb47519ac4b5/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
     "desc": "【御朱印巡りの思い出を、一生の宝物に。】",
     "url": "https://apps.apple.com/jp/app/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%BE%A1%E6%9C%B1%E5%8D%B0%E5%B8%B3-%E5%86%99%E7%9C%9F%E3%81%A8%E5%9C%B0%E5%9B%B3%E3%81%A7%E5%B7%A1%E3%82%8B%E5%8F%82%E6%8B%9D%E8%A8%98%E9%8C%B2/id6756067517?uo=4",
     "releaseDate": "2025-12-03T08:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "デジタル御朱印帳 - 写真と地図で巡る参拝記録",
-    "subtitle": "写真と地図で巡る参拝記録"
+    "subtitle": "写真と地図で巡る参拝記録",
+    "keywords": "でじたるごしゅいんちょう"
   },
   {
     "id": "6759067087",
@@ -1848,7 +2286,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Pet Bar - ペットバー",
-    "subtitle": "ペットバー"
+    "subtitle": "ペットバー",
+    "keywords": "ぺっとばー"
   },
   {
     "id": "6756741531",
@@ -1878,7 +2317,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "らくらく透過 - AI背景切り抜き",
-    "subtitle": "AI背景切り抜き"
+    "subtitle": "AI背景切り抜き",
+    "keywords": "らくらくとうか"
   },
   {
     "id": "6761688601",
@@ -1893,7 +2333,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Atode - Todoタスク管理",
-    "subtitle": "Todoタスク管理"
+    "subtitle": "Todoタスク管理",
+    "keywords": "あとで"
   },
   {
     "id": "6756195666",
@@ -1908,7 +2349,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "UniTable – 大学生の時間割アプリ",
-    "subtitle": "大学生の時間割アプリ"
+    "subtitle": "大学生の時間割アプリ",
+    "shortName": "UniTable",
+    "keywords": "ゆにてーぶる"
   },
   {
     "id": "6775682746",
@@ -1946,14 +2389,15 @@
     "category": "utility",
     "categoryName": "ツール",
     "tag": "旅行・おでかけ",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/c8/dd/6cc8dda2-7298-2482-9cf9-838d1c4ce1be/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/4c/ef/964cef36-3243-4cb9-d940-448b7ee71b90/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
     "desc": "「シェア旅」は、旅行計画（しおり）を共同管理できるアプリです。",
     "url": "https://apps.apple.com/jp/app/%E3%82%B7%E3%82%A7%E3%82%A2%E6%97%85-%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E6%97%85%E8%A1%8C%E8%A8%88%E7%94%BB/id6799624265?uo=4",
     "releaseDate": "2026-08-17T07:00:00Z",
     "featured": false,
     "badgeText": "おすすめ",
     "displayName": "シェア旅 - みんなで旅行計画",
-    "subtitle": "みんなで旅行計画"
+    "subtitle": "みんなで旅行計画",
+    "keywords": "しぇあたび"
   },
   {
     "id": "6771248642",
@@ -1968,7 +2412,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "BetLog - ギャンブル収支管理",
-    "subtitle": "ギャンブル収支管理"
+    "subtitle": "ギャンブル収支管理",
+    "keywords": "べっとろぐ"
   },
   {
     "id": "6755838105",
@@ -1983,7 +2428,9 @@
     "featured": false,
     "badgeText": "",
     "displayName": "スワイプ写真整理 フォトクリーナー - PicSwipe",
-    "subtitle": "PicSwipe"
+    "subtitle": "スワイプで写真や動画を整理",
+    "shortName": "PicSwipe",
+    "keywords": "ぴっくすわいぷ"
   },
   {
     "id": "6756079291",
@@ -2015,7 +2462,7 @@
     "displayName": "TUMU - ブロック積み上げ対戦ゲーム",
     "subtitle": "ブロック積み上げ対戦ゲーム",
     "multiplayer": {
-      "order": 33,
+      "order": 41,
       "title": "TUMU - ブロック積み上げ対戦ゲーム",
       "playerCount": "オンライン対戦",
       "summary": "タイミングよくブロックを積み、友達と高さを競う。",
@@ -2033,7 +2480,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "つむ"
   },
   {
     "id": "6757651727",
@@ -2048,7 +2496,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "GodNotes",
-    "subtitle": "仕事効率化アプリ"
+    "subtitle": "手書きノート",
+    "keywords": "ごっどのーつ"
   },
   {
     "id": "6778833902",
@@ -2078,22 +2527,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "自撮りライト - 女優ライト",
-    "subtitle": "女優ライト"
-  },
-  {
-    "id": "6756276836",
-    "name": "スピードメーター | 速度計",
-    "category": "utility",
-    "categoryName": "ツール",
-    "tag": "ナビゲーション",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/0f/14/d10f1484-3ec8-47dc-a386-77ffbfdec85f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "desc": "GPSを使用してリアルタイムで現在の移動速度を表示するアプリです。",
-    "url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC-%E9%80%9F%E5%BA%A6%E8%A8%88/id6756276836?uo=4",
-    "releaseDate": "2025-12-09T08:00:00Z",
-    "featured": false,
-    "badgeText": "",
-    "displayName": "スピードメーター | 速度計",
-    "subtitle": "速度計"
+    "subtitle": "女優ライト",
+    "keywords": "じどりらいと"
   },
   {
     "id": "6789661298",
@@ -2108,22 +2543,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "RunLog - ランニング記録",
-    "subtitle": "ランニング記録"
-  },
-  {
-    "id": "6760097574",
-    "name": "黒歴史検索 for X",
-    "category": "utility",
-    "categoryName": "ツール",
-    "tag": "ツール",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/4f/71/ae4f712f-e06b-209d-6e6f-d21e23d55612/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "desc": "「あの頃、自分は何を呟いていたんだろう…？」膨大な過去の呟きから、あなたの「黒歴史」をAIが発掘・分析します。",
-    "url": "https://apps.apple.com/jp/app/%E9%BB%92%E6%AD%B4%E5%8F%B2%E6%A4%9C%E7%B4%A2-for-x/id6760097574?uo=4",
-    "releaseDate": "2026-03-18T07:00:00Z",
-    "featured": false,
-    "badgeText": "",
-    "displayName": "黒歴史検索 for X",
-    "subtitle": "ツールアプリ"
+    "subtitle": "ランニング記録",
+    "keywords": "らんろぐ"
   },
   {
     "id": "6757703581",
@@ -2131,14 +2552,15 @@
     "category": "productivity",
     "categoryName": "仕事効率化・学習",
     "tag": "仕事効率化",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/59/2b/7a592be8-d195-b06f-a6d1-0a58d594bbd8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/c9/67/2cc96716-9b3a-6fa8-5a25-17469e8570fb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "「メモ」の、その先へ。",
     "url": "https://apps.apple.com/jp/app/monomemo-%E9%9A%8E%E5%B1%A4%E5%9E%8B%E3%83%A1%E3%83%A2%E5%B8%B3-todo%E3%83%AA%E3%82%B9%E3%83%88/id6757703581?uo=4",
     "releaseDate": "2026-01-13T08:00:00Z",
     "featured": false,
     "badgeText": "",
     "displayName": "MonoMemo - 階層型メモ帳&ToDoリスト",
-    "subtitle": "階層型メモ帳&ToDoリスト"
+    "subtitle": "階層型メモ帳&ToDoリスト",
+    "keywords": "ものめも"
   },
   {
     "id": "6758195775",
@@ -2153,7 +2575,7 @@
     "featured": false,
     "badgeText": "",
     "displayName": "シンプルなパスワード管理",
-    "subtitle": "ツールアプリ"
+    "subtitle": "パスワードをまとめて管理"
   },
   {
     "id": "6758083475",
@@ -2168,7 +2590,8 @@
     "featured": false,
     "badgeText": "",
     "displayName": "シンプルなToDoリスト - ウィジェット対応",
-    "subtitle": "ウィジェット対応"
+    "subtitle": "ウィジェット対応",
+    "keywords": "とぅーどぅー"
   },
   {
     "id": "6759006870",
@@ -2198,6 +2621,7 @@
     "featured": false,
     "badgeText": "",
     "displayName": "Eigly - 英語勉強 単語と文法",
-    "subtitle": "英語勉強 単語と文法"
+    "subtitle": "英語勉強 単語と文法",
+    "keywords": "えいご"
   }
 ]
