@@ -67,7 +67,10 @@
       document.body.classList.add('picked');
       dialog.showModal();
     }
+    // The stage is almost black, with a trace of the icon's colour; the dock fades into it.
+    dialog.style.setProperty('--room', `rgb(${app.light.map(v => Math.round(255 * ((v / 255) ** 2.2 * .05 + .002) ** (1 / 2.2)))})`);
     dialog.scrollTop = 0;
+    if (!still.matches) $('.info').getAnimations({subtree:true}).forEach(a => { a.cancel(); a.play(); });
     wake();
   }
   function neighbour(dir) {
@@ -348,7 +351,7 @@
   };
   const inst = new Float32Array(N * 12);
   const lin = c => c.map(v => (v / 255) ** 2.2);
-  const tints = APPS.map(a => lin(a.color));
+  const tints = APPS.map(a => lin(a.color)), lights = APPS.map(a => lin(a.light));
   const tileVao = gl.createVertexArray();
   gl.bindVertexArray(tileVao);
   buffer(gl.ARRAY_BUFFER, mesh.verts);
@@ -841,7 +844,7 @@
 
     /* Close-up of the chosen app */
     const lift = picked >= 0 ? dialog.scrollTop : 0;   // on phones the pictures scroll away with the text
-    const anchor = wide ? [W * .27, H * .5, Math.min(W * .27, H * .5, 380)] : [W * .5, H * .255 - lift, Math.min(W * .54, H * .29)];
+    const anchor = wide ? [W * .27, H * .5, Math.min(W * .27, H * .5, 380)] : [W * .5, H * .275 - lift, Math.min(W * .56, H * .3)];
     const depth = Math.min(reach * .9, 14), pxWorld = 2 * TAN * depth / H;
     const near = unproject(anchor[0], anchor[1], depth);
     tilt[0] = follow(tilt[0], picked >= 0 && pointer.on ? clamp((pointer.x - anchor[0]) / W, -1, 1) * .7 : 0, 6, .002);
@@ -869,9 +872,9 @@
       if (far > 2.6) return;
       s.show = follow(s.show, 1, 5, .01);
       const box = anchorSlab(anchor, s), side = Math.sign(o) * Math.min(1, far), depthBack = Math.min(far, 1) * 1.1 + Math.max(0, far - 1) * .9;
-      const x = roll ? 0 : side * Math.min(box.w * .5 + lead.w * .2, W * .15) + Math.sign(o) * Math.max(0, far - 1) * box.w * .16;
+      const x = roll ? 0 : side * Math.min(box.w * .5 + lead.w * .2, W * (wide ? .16 : .3)) + Math.sign(o) * Math.max(0, far - 1) * box.w * .16;
       const rise = roll ? -side * (box.h * .5 + lead.h * .32) - Math.sign(o) * Math.max(0, far - 1) * box.h * .2 : 0;
-      const fade = clamp((n > 4 ? 2.5 : n / 2 + .05) - far, 0, .5) * 2, open = ease(albumOn * 1.25 - .12 * far);
+      const fade = clamp((roll && !wide ? 1.5 : n > 4 ? 2.5 : n / 2 + .05) - far, 0, .5) * 2, open = ease(albumOn * 1.25 - .12 * far);
       const c = [0, 1, 2].map(j => near[j] + cam.x[j] * x * open * pxWorld + cam.y[j] * (rise * open * pxWorld - (1 - open) * .6) - cam.z[j] * (depthBack + .5) * box.h * pxWorld * .28);
       if (fade * open > .01) slabs.push({s, at:c, half:[box.w * pxWorld / 2, box.h * pxWorld / 2, Math.min(box.w, box.h) * pxWorld * .022], scale:fade * open,
         turn:qmul(front, qmul(turnY((roll ? 0 : -side * .85 * open) + tilt[0] * .45), turnX((roll ? -side * .8 * open : 0) + tilt[1] * .4)))});
@@ -944,8 +947,10 @@
       const g = gone[i] = follow(gone[i], picked >= 0 && picked !== i ? 1 : 0, 7 + r * 5, .004);
       if (c > 0) {
         // The icon steps to the corner of its own screenshots once they are ready.
-        const aside = ease(albumOn), small = Math.min(lead.h * (roll ? .5 : .27), lead.w * .62);
-        const spotP = near.map((v, j) => v + aside * pxWorld * (cam.x[j] * -lead.w * .5 + cam.y[j] * (-lead.h * .5 + small * .32) + cam.z[j] * lead.h * .16));
+        const aside = ease(albumOn), small = Math.min(lead.h * (roll ? wide ? .5 : .4 : .27), lead.w * .62);
+        // On phones it stays inside the screen, and hangs below a wide picture instead of covering its title.
+        const inset = wide ? 0 : small * (roll ? .35 : .1), drop = roll && !wide ? -small * .12 : small * .32;
+        const spotP = near.map((v, j) => v + aside * pxWorld * (cam.x[j] * (inset - lead.w * .5) + cam.y[j] * (drop - lead.h * .5) + cam.z[j] * lead.h * .16));
         P = mix(P, spotP, c);
         scale = mix(scale, mix(anchor[2], small, aside) * pxWorld, c);
         const show = picked === i ? qmul(front, qmul(turnY(tilt[0] + spin), turnX(tilt[1]))) : front;
@@ -963,14 +968,14 @@
     const inside = ease((pos - heroH) / (storeTop - H * .5 - heroH));
     const dawn = ease(q2 * 1.7);
     const chosenNow = picked >= 0;
-    const goalRoom = chosenNow ? tints[picked] : mix(BLACK, STORE, dawn);
-    const goalGlow = chosenNow ? tints[picked].map(v => (1 - v) * .45) : mix(mix([.012, .013, .017], [1, 1, 1], inside ** 2 * e1), [0, 0, 0], dawn);
-    const goalSpot = chosenNow ? [anchor[0] / W, 1 - anchor[1] / H, 5, 0] : [.5, .5 + view.shift[1] * .5, mix(mix(3.4, 26, e1), 1.2, ease(inside)), 0];
+    const goalRoom = chosenNow ? lights[picked].map(v => v * .05 + .002) : mix(BLACK, STORE, dawn);
+    const goalGlow = chosenNow ? lights[picked].map(v => v * .95) : mix(mix([.012, .013, .017], [1, 1, 1], inside ** 2 * e1), [0, 0, 0], dawn);
+    const goalSpot = chosenNow ? [anchor[0] / W, 1 - anchor[1] / H, wide ? 5 : 13, 0] : [.5, .5 + view.shift[1] * .5, mix(mix(3.4, 26, e1), 1.2, ease(inside)), 0];
     const rate = chosenNow ? 6 : 14, chase = (from, to) => from ? from.map((v, k) => follow(v, to[k], rate, .0006)) : to;
     room = chase(room, goalRoom); glow = chase(glow, goalGlow); spot = chase(spot, goalSpot);
 
     const named = clamp((intro - .2) / .9) * clamp(1 - q1 * 3.2) * (1 - Math.max(...gone));
-    draw({night:1 - e2, wall:mix(-14, -THICK - .22, ease(q2 * 1.15)), wallOn:ease(q2 * 2 - .7),
+    draw({night:Math.max(1 - e2, ...chosen), wall:mix(-14, -THICK - .22, ease(q2 * 1.15)), wallOn:ease(q2 * 2 - .7),
       fog:mix(mix(.026 / zoom, .047, e1), 0, ease(q2 * 1.6)) * (1 - Math.max(...chosen)), named, base, slabs, tint:tints[Math.max(0, picked)],
       focus:[mix((Math.hypot(...set[0].eye) - (wide ? 1.2 : 0)) * .84, 7, e1),   // just in front of the name, whatever the window
          mix(.62, 0, ease(q2 * 2)) * (1 - Math.max(...chosen)) + Math.max(0, gather) * .3, .12],
@@ -983,7 +988,7 @@
 
   /* Size on screen, in pixels, of a screenshot shown beside the text. */
   function anchorSlab(anchor, s) {
-    const ratio = s?.ratio || .46, maxH = wide ? Math.min(H * .66, W * .48) : H * (ratio > 1 ? .16 : .33), maxW = wide ? W * .36 : W * .7;
+    const ratio = s?.ratio || .46, maxH = wide ? Math.min(H * .74, W * .5) : H * (ratio > 1 ? .19 : .385), maxW = wide ? W * .4 : W * .84;
     const h = Math.min(maxH, maxW / ratio);
     return {w:h * ratio, h};
   }

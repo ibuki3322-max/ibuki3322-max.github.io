@@ -67,16 +67,21 @@
 <p id="tip" hidden></p>
 
 <dialog id="app" aria-labelledby="appName">
-  <button type="button" id="close">閉じる</button>
-  <div class="info">
-    <p class="meta"></p>
-    <h2 id="appName"></h2>
-    <p class="sub"></p>
-    <p class="desc"></p>
-    <div class="row"><a class="solid" id="toStore" target="_blank" rel="noopener noreferrer">App Storeで入手</a><a class="line" id="toMore">詳しく見る</a></div>
-    <div class="extra"></div>
+  <button type="button" class="round" id="close" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  <div class="sheet">
+    <div class="info">
+      <p class="meta"></p>
+      <h2 id="appName"></h2>
+      <p class="sub"></p>
+      <p class="desc"></p>
+      <div class="links"><a id="toMore">詳しく見る</a><span class="extra"></span></div>
+    </div>
+    <div class="dock">
+      <button type="button" class="round" id="prev" aria-label="前のアプリ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+      <a class="solid" id="toStore" target="_blank" rel="noopener noreferrer">App Storeで入手</a>
+      <button type="button" class="round" id="next" aria-label="次のアプリ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
   </div>
-  <div class="step"><button type="button" id="prev">前のアプリ</button><button type="button" id="next">次のアプリ</button></div>
 </dialog>
 
 <script id="data" type="application/json">{{DATA}}</script>

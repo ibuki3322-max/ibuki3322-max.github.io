@@ -14,7 +14,7 @@
     "displayName": "価値ズレ！ - 価値観協力オンラインゲーム",
     "subtitle": "みんなの価値観を当てる協力ゲーム",
     "multiplayer": {
-      "order": 12,
+      "order": 18,
       "title": "価値ズレ！ - 価値観協力オンラインゲーム",
       "playerCount": "最大8人・1台でも",
       "summary": "みんなの価値観を予想し、すり合わせてクリアを目指すパーティーゲーム。",
@@ -57,7 +57,7 @@
     "displayName": "イントロキング - 音楽イントロクイズ",
     "subtitle": "曲名を早押しで当てる音楽クイズ",
     "multiplayer": {
-      "order": 14,
+      "order": 20,
       "title": "イントロキング - 音楽イントロクイズ",
       "playerCount": "1台で2〜6人",
       "summary": "イントロを聞いて曲名を早押し。1台のiPhoneでパーティー対戦。",
@@ -97,7 +97,7 @@
     "displayName": "お絵描きタワーバトル",
     "subtitle": "描いた絵を積み上げて対戦！",
     "multiplayer": {
-      "order": 18,
+      "order": 24,
       "title": "お絵描きタワーバトル",
       "playerCount": "1台で対戦",
       "summary": "自分で描いた形を積み上げて勝負。端末を交互に使って対戦。",
@@ -138,7 +138,7 @@
     "displayName": "指打 - フリック入力オンライン対戦",
     "subtitle": "フリック入力でオンライン対戦",
     "multiplayer": {
-      "order": 42,
+      "order": 45,
       "title": "指打 - フリック入力オンライン対戦",
       "playerCount": "オンライン対戦",
       "summary": "フリック入力の腕前をリアルタイムで競うタイピング対戦。",
@@ -229,7 +229,7 @@
     "category": "lifestyle",
     "categoryName": "ライフスタイル・健康",
     "tag": "ライフスタイル",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/40/28/c5402839-975c-b43c-8664-f71af278c8b0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/e7/48/46e74871-8d93-eb32-a91c-bcda21c77c09/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "desc": "ふたりの毎日を、もっと近くに。",
     "url": "https://apps.apple.com/jp/app/pair-link-%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB%E3%82%A2%E3%83%97%E3%83%AA-%E8%A8%98%E5%BF%B5%E6%97%A5/id6760930119?uo=4",
     "releaseDate": "2026-03-28T07:00:00Z",
@@ -245,7 +245,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/ff/ad/14ffad06-c6d4-8183-6bf4-6dcc26aa72c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/0f/56/470f56f1-41d2-18ce-829f-18c3e2607d7c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "desc": "野生のモンスターを仲間にし、配合で特性を受け継ごう。自分で育てた4体で闘技場に挑むターン制RPG。",
     "url": "https://apps.apple.com/jp/app/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B3%E3%83%AD%E3%82%B7%E3%82%A2%E3%83%A0-%E9%85%8D%E5%90%88%E8%82%B2%E6%88%90rpg/id6846163425?uo=4",
     "releaseDate": "2026-12-13T08:00:00Z",
@@ -262,7 +262,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/5f/2e/d65f2e44-8c86-5eec-cd26-00663b09abd5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/53/46/f653467f-e4cb-1224-426a-cca147fa112a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "desc": "釣りや畑仕事で集めた材料で料理や家具を作ろう。友達の島に遊びに行ったり、船でスポーツの島に出かけたりできます。",
     "url": "https://apps.apple.com/jp/app/planet-land-%E5%B3%B6%E3%81%90%E3%82%89%E3%81%97%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%95/id6845123989?uo=4",
     "releaseDate": "2026-12-09T08:00:00Z",
@@ -299,21 +299,21 @@
   },
   {
     "id": "6842546042",
-    "name": "どっちが運転!? - 2人乗り自転車",
+    "name": "どっちが運転!? - 2人で協力する自転車",
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/96/d1/3896d194-3d59-ade9-ea47-38b23fc45e05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/d2/e6/31d2e6c0-1e77-63a2-0b32-418a3f40324b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
     "desc": "2人で同じ方向にハンドルを切れば急カーブ、逆に切ると直進。声を掛け合い、転ばずにどこまで走れるか挑戦！",
-    "url": "https://apps.apple.com/jp/app/%E3%81%A9%E3%81%A3%E3%81%A1%E3%81%8C%E9%81%8B%E8%BB%A2-2%E4%BA%BA%E4%B9%97%E3%82%8A%E8%87%AA%E8%BB%A2%E8%BB%8A/id6842546042?uo=4",
+    "url": "https://apps.apple.com/jp/app/%E3%81%A9%E3%81%A3%E3%81%A1%E3%81%8C%E9%81%8B%E8%BB%A2-2%E4%BA%BA%E3%81%A7%E5%8D%94%E5%8A%9B%E3%81%99%E3%82%8B%E8%87%AA%E8%BB%A2%E8%BB%8A/id6842546042?uo=4",
     "releaseDate": "2026-12-07T08:00:00Z",
     "featured": false,
     "badgeText": "",
-    "displayName": "どっちが運転!? - 2人乗り自転車",
+    "displayName": "どっちが運転!? - 2人で協力する自転車",
     "subtitle": "ふたりでハンドルを切る協力アクション",
     "multiplayer": {
-      "order": 1,
-      "title": "どっちが運転!? - 2人乗り自転車",
+      "order": 7,
+      "title": "どっちが運転!? - 2人で協力する自転車",
       "playerCount": "2人で協力",
       "summary": "2人で1台の自転車を操作。途中で役割が入れ替わっても、息を合わせて障害物を避けよう。",
       "modes": [
@@ -339,7 +339,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/12/0b/62120bb2-3e24-4635-502d-8d1968203101/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/7f/38/f07f387e-0f77-95d9-1f63-f7878e871ce2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "desc": "箱を少しずつ回して橋から落とす？ 揺れるリングをフックに掛ける？ 3Dのゲームセンターで何度でも試せます。",
     "url": "https://apps.apple.com/jp/app/%E3%82%AF%E3%83%AC%E3%83%97%E3%83%A9-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/id6842811568?uo=4",
     "releaseDate": "2026-12-06T08:00:00Z",
@@ -354,7 +354,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/84/94/ff8494e2-799b-05be-66f7-4f033d7d9570/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/96/05/7c9605c8-57cd-6bbb-5db0-bfd2a7de2493/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "仕入れた商品に値段を付けてレジに立とう。麻辣湯のお店では、注文に合わせて麺をゆで、辛さを調節します。",
     "url": "https://apps.apple.com/jp/app/my-mart-%E3%81%8A%E5%BA%97%E7%B5%8C%E5%96%B6%E3%82%B2%E3%83%BC%E3%83%A0/id6842537258?uo=4",
     "releaseDate": "2026-12-06T08:00:00Z",
@@ -379,7 +379,7 @@
     "displayName": "RALLY DUO - ふたりで走るラリー",
     "subtitle": "ドライバーとナビで挑む山道レース",
     "multiplayer": {
-      "order": 2,
+      "order": 8,
       "title": "RALLY DUO - ふたりで走るラリー",
       "playerCount": "2人で協力",
       "summary": "地図を読むナビと車を操るドライバー。次のカーブを伝え合って山道を駆け抜けよう。",
@@ -430,7 +430,7 @@
     "displayName": "Arcadia Lore",
     "subtitle": "声で魔法を唱えるアクションRPG",
     "multiplayer": {
-      "order": 3,
+      "order": 9,
       "title": "Arcadia Lore",
       "playerCount": "協力は最大4人・対戦は1対1",
       "summary": "役割を分け、声で技や魔法を繰り出して巨大な脈獣に挑もう。闘技場での対戦も。",
@@ -471,7 +471,7 @@
     "displayName": "BRIXRAID（ブリックスレイド）",
     "subtitle": "ブロックで築く城とチーム戦",
     "multiplayer": {
-      "order": 4,
+      "order": 10,
       "title": "BRIXRAID（ブリックスレイド）",
       "playerCount": "3対3",
       "summary": "ブロックを積んで城を強化。仲間と攻め役と守り役に分かれてクリスタルを奪い合おう。",
@@ -503,7 +503,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/a8/68/22a86844-c7b8-3e79-1ba4-14dca86ca06e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/ef/53/64ef539a-15a7-bdb9-b050-7dd9543ff548/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "desc": "配合から調教まで手をかけた愛馬でレースへ。位置取りや追い出すタイミングを自分で決めて、G1制覇を目指そう。",
     "url": "https://apps.apple.com/jp/app/jockey-circuit-%E7%AB%B6%E9%A6%AC%E3%82%B2%E3%83%BC%E3%83%A0/id6836818591?uo=4",
     "releaseDate": "2026-11-24T08:00:00Z",
@@ -512,7 +512,7 @@
     "displayName": "JOCKEY CIRCUIT - 競馬ゲーム",
     "subtitle": "牧場で育てた愛馬に自分で騎乗",
     "multiplayer": {
-      "order": 5,
+      "order": 11,
       "title": "JOCKEY CIRCUIT - 競馬ゲーム",
       "playerCount": "最大6人",
       "summary": "友達と部屋コードで集まり、同じレースに出走。最後の直線で仕掛けるタイミングが勝負。",
@@ -548,7 +548,7 @@
     "displayName": "わちゃぽ-友達とオンライン対戦パーティーゲーム",
     "subtitle": "通話しながら楽しめる40種類以上のゲーム",
     "multiplayer": {
-      "order": 6,
+      "order": 12,
       "title": "わちゃぽ-友達とオンライン対戦パーティーゲーム",
       "playerCount": "2〜4人",
       "summary": "友達と通話しながらトランプや人狼で対戦。40種類以上から次のゲームを選ぼう。",
@@ -575,7 +575,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/8e/3c/478e3c0d-67b0-d041-4c79-b17ac615915b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/54/e9/6f54e99b-6049-6072-aa5d-1b4679727d47/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "おもちをついたり、大なわを跳んだり。曲に合わせてタップやフリックを決め、みんなでタイミングをそろえよう。",
     "url": "https://apps.apple.com/jp/app/just-land-%E3%83%AA%E3%82%BA%E3%83%A0%E3%82%B2%E3%83%BC%E3%83%A0/id6826053291?uo=4",
     "releaseDate": "2026-10-27T07:00:00Z",
@@ -584,7 +584,7 @@
     "displayName": "JUST LAND - リズムゲーム",
     "subtitle": "合図を聞き分けてリズムに乗ろう",
     "multiplayer": {
-      "order": 7,
+      "order": 13,
       "title": "JUST LAND - リズムゲーム",
       "playerCount": "最大4人",
       "summary": "合図に合わせてタップやフリック。全員のタイミングをぴったり合わせてシンクロを狙おう。",
@@ -636,7 +636,7 @@
     "displayName": "らくがきアリーナ - お絵かきバトル",
     "subtitle": "お絵かきバトル",
     "multiplayer": {
-      "order": 21,
+      "order": 27,
       "title": "らくがきアリーナ - お絵かきバトル",
       "playerCount": "オンライン対戦",
       "summary": "描いた落書きがファイターに。合言葉で友達とのバトルも。",
@@ -671,7 +671,7 @@
     "displayName": "WordBlade - 文字で戦うコマバトル",
     "subtitle": "文字で戦うコマバトル",
     "multiplayer": {
-      "order": 22,
+      "order": 28,
       "title": "WordBlade - 文字で戦うコマバトル",
       "playerCount": "1対1",
       "summary": "好きな一文字をコマにして戦う。部屋のコードで友達と勝負。",
@@ -698,7 +698,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/c9/64/25c964db-ed94-e18c-1b67-554c76ff44b8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/6e/25/236e25ed-92ad-4518-b690-b50aace71481/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "ころころ、ぽよん。ふわふわの「パフ」をころがして、空と大地の冒険へ！",
     "url": "https://apps.apple.com/jp/app/puffbound-%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%A7%E5%8D%94%E5%8A%9B%E3%81%93%E3%82%8D%E3%81%93%E3%82%8D%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6819507515?uo=4",
     "releaseDate": "2026-10-07T07:00:00Z",
@@ -707,7 +707,7 @@
     "displayName": "Puffbound ふたりで協力ころころアクション",
     "subtitle": "ふたりで協力ころころアクション",
     "multiplayer": {
-      "order": 8,
+      "order": 14,
       "title": "Puffbound ふたりで協力ころころアクション",
       "playerCount": "2人で協力",
       "summary": "まんまるのパフを転がし、投げ合いながら仕掛けを解く物理アクション。",
@@ -735,7 +735,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/63/78/f16378d3-5809-ab67-3a9e-3823cc00783b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/57/60/a0576044-8e6f-ef0d-1903-b5db99b89c1c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "注文が止まらない！小さな厨房を、手際と段取りで回しきれ。",
     "url": "https://apps.apple.com/jp/app/cook-panic-%E5%8D%94%E5%8A%9B%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/id6817883757?uo=4",
     "releaseDate": "2026-10-01T07:00:00Z",
@@ -744,7 +744,7 @@
     "displayName": "Cook Panic - 協力クッキングアクション",
     "subtitle": "協力クッキングアクション",
     "multiplayer": {
-      "order": 9,
+      "order": 15,
       "title": "Cook Panic - 協力クッキングアクション",
       "playerCount": "2人で協力",
       "summary": "食材の準備と調理を分担。ふたりで厨房を切り盛りするアクション。",
@@ -780,7 +780,7 @@
     "displayName": "ぷにまじ",
     "subtitle": "同じ数字をくっつけるパズル",
     "multiplayer": {
-      "order": 25,
+      "order": 29,
       "title": "ぷにまじ",
       "playerCount": "オンライン対戦",
       "summary": "数字のかたまりを弾いて合体。合言葉で友達と対戦。",
@@ -815,7 +815,7 @@
     "displayName": "星の旅人 - 空を飛ぶ協力アドベンチャー",
     "subtitle": "空を飛ぶ協力アドベンチャー",
     "multiplayer": {
-      "order": 10,
+      "order": 16,
       "title": "星の旅人 - 空を飛ぶ協力アドベンチャー",
       "playerCount": "2〜4人",
       "summary": "空の島々を巡り、仲間とクリスタルを集めて星の門をひらく冒険。",
@@ -837,48 +837,12 @@
     "keywords": "ほしのたびびと"
   },
   {
-    "id": "6814723060",
-    "name": "Over3 - 三目並べ",
-    "category": "game",
-    "categoryName": "ゲーム",
-    "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/ae/c8/a4aec899-94b1-2a4f-8d7d-49d6c8a8f3d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "desc": "3つ並べるだけ。なのに、並べ終わらない。Over3は、○×ゲームの3×3の盤に「駒の大きさ」と「かぶせる」を足した対戦ボードゲームです。ルールは1分で覚えられるのに、勝ち筋は最後まで読み切れません。",
-    "url": "https://apps.apple.com/jp/app/over3-%E4%B8%89%E7%9B%AE%E4%B8%A6%E3%81%B9/id6814723060?uo=4",
-    "releaseDate": "2026-09-23T07:00:00Z",
-    "featured": false,
-    "badgeText": "",
-    "displayName": "Over3 - 三目並べ",
-    "subtitle": "三目並べ",
-    "multiplayer": {
-      "order": 23,
-      "title": "Over3 - 三目並べ",
-      "playerCount": "1対1",
-      "summary": "大きさの違う駒をかぶせて読み合う、進化した三目並べ。",
-      "modes": [
-        "online",
-        "versus"
-      ],
-      "tags": [
-        {
-          "mode": "online",
-          "label": "オンライン"
-        },
-        {
-          "mode": "versus",
-          "label": "対戦"
-        }
-      ]
-    },
-    "keywords": "おーばーすりー"
-  },
-  {
     "id": "6814103261",
     "name": "Tether Up! - ロープで登る協力ゲーム",
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/95/59/70955955-cf17-5c85-480e-c499e73419e7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/0c/0d/600c0d0f-3df6-3cde-afd0-5963462c3cbd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "一本のロープで、ふたりはつながっている。",
     "url": "https://apps.apple.com/jp/app/tether-up-%E3%83%AD%E3%83%BC%E3%83%97%E3%81%A7%E7%99%BB%E3%82%8B%E5%8D%94%E5%8A%9B%E3%82%B2%E3%83%BC%E3%83%A0/id6814103261?uo=4",
     "releaseDate": "2026-09-21T07:00:00Z",
@@ -887,7 +851,7 @@
     "displayName": "Tether Up! - ロープで登る協力ゲーム",
     "subtitle": "ロープで登る協力ゲーム",
     "multiplayer": {
-      "order": 11,
+      "order": 17,
       "title": "Tether Up! - ロープで登る協力ゲーム",
       "playerCount": "2人で協力",
       "summary": "一本のロープでつながった相棒と、息を合わせて高みを目指す。",
@@ -925,7 +889,7 @@
     "displayName": "BLASTLOOP - ふっとばし対戦アクション",
     "subtitle": "ふっとばし対戦アクション",
     "multiplayer": {
-      "order": 19,
+      "order": 25,
       "title": "BLASTLOOP - ふっとばし対戦アクション",
       "playerCount": "2〜4人",
       "summary": "撃って、ためて、場外へ吹き飛ばす。短いラウンドで盛り上がる対戦アクション。",
@@ -947,48 +911,12 @@
     "keywords": "ぶらすとるーぷ"
   },
   {
-    "id": "6812982525",
-    "name": "VoiceFight - 声でバトル",
-    "category": "game",
-    "categoryName": "ゲーム",
-    "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/9b/a1/b19ba196-2742-34a7-8d8d-5382166d601b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "desc": "声で戦う！「ボイスファイト」は、マイクに向かって叫んで、吠えて、まねして戦う“声”の対戦ゲームです。操作はかんたん、必要なのはあなたの声だけ。ひとりで記録に挑戦するのも、友だちとリアルタイムで勝負するのも、思わず笑って盛り上がります。",
-    "url": "https://apps.apple.com/jp/app/voicefight-%E5%A3%B0%E3%81%A7%E3%83%90%E3%83%88%E3%83%AB/id6812982525?uo=4",
-    "releaseDate": "2026-09-21T07:00:00Z",
-    "featured": false,
-    "badgeText": "",
-    "displayName": "VoiceFight - 声でバトル",
-    "subtitle": "声でバトル",
-    "multiplayer": {
-      "order": 24,
-      "title": "VoiceFight - 声でバトル",
-      "playerCount": "1対1",
-      "summary": "声を使ったミッションで勝負。離れた友達ともリアルタイム対戦。",
-      "modes": [
-        "online",
-        "versus"
-      ],
-      "tags": [
-        {
-          "mode": "online",
-          "label": "オンライン"
-        },
-        {
-          "mode": "versus",
-          "label": "対戦"
-        }
-      ]
-    },
-    "keywords": "ぼいすふぁいと"
-  },
-  {
     "id": "6810709252",
     "name": "RHYVE",
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/30/f2/3030f207-c25d-2089-4f47-0bf73c2ef61d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/16/76/0b167655-370f-088f-3bee-d8f90445a90e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "好きな曲を、そのまま音ゲーに。",
     "url": "https://apps.apple.com/jp/app/rhyve/id6810709252?uo=4",
     "releaseDate": "2026-09-16T07:00:00Z",
@@ -1003,7 +931,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/e8/19/68e81940-c4c5-9149-662e-fee4a7039ffa/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/31/25/013125a9-c6eb-22f1-8d76-308a7621720e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
     "desc": "見知らぬ道。頼れるのは、目の前に広がる景色だけ。",
     "url": "https://apps.apple.com/jp/app/kokodoko-%E7%8F%BE%E5%9C%A8%E5%9C%B0%E3%82%92%E5%BD%93%E3%81%A6%E3%82%8D/id6810112717?uo=4",
     "releaseDate": "2026-09-14T07:00:00Z",
@@ -1012,7 +940,7 @@
     "displayName": "Kokodoko - 現在地を当てろ",
     "subtitle": "現在地を当てろ",
     "multiplayer": {
-      "order": 20,
+      "order": 26,
       "title": "Kokodoko - 現在地を当てろ",
       "playerCount": "2〜8人",
       "summary": "景色の手がかりから現在地を推理。友達とスコアを競う。",
@@ -1063,21 +991,6 @@
     "displayName": "Tikemy - ライブ記録＆チケット管理",
     "subtitle": "ライブ記録＆チケット管理",
     "keywords": "ちけみー"
-  },
-  {
-    "id": "6803606019",
-    "name": "ねこさがし - にゃんこパズル",
-    "category": "game",
-    "categoryName": "ゲーム",
-    "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/28/28/9a282857-3c93-80f1-8d9f-f2498aec3973/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "desc": "盤面のすべてのネコを、たった3つのルールだけで探し出そう。数独とマインスイーパが合体したような、純粋ロジックパズルゲーム「ねこさがし」。",
-    "url": "https://apps.apple.com/jp/app/%E3%81%AD%E3%81%93%E3%81%95%E3%81%8C%E3%81%97-%E3%81%AB%E3%82%83%E3%82%93%E3%81%93%E3%83%91%E3%82%BA%E3%83%AB/id6803606019?uo=4",
-    "releaseDate": "2026-09-10T07:00:00Z",
-    "featured": false,
-    "badgeText": "",
-    "displayName": "ねこさがし - にゃんこパズル",
-    "subtitle": "にゃんこパズル"
   },
   {
     "id": "6809020176",
@@ -1158,7 +1071,7 @@
     "displayName": "Hide in Art - かくれんぼ",
     "subtitle": "かくれんぼ",
     "multiplayer": {
-      "order": 26,
+      "order": 30,
       "title": "Hide in Art - かくれんぼ",
       "playerCount": "オンライン対戦",
       "summary": "絵画に隠れる側と見つける側に分かれて遊ぶかくれんぼ。",
@@ -1185,7 +1098,7 @@
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "assets/fit-in-icon.webp",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/77/6f/29776f8d-8740-b29b-3f38-81d4ddee2643/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "desc": "迫りくる壁との、コンマ数秒の駆け引き。",
     "url": "https://apps.apple.com/jp/app/fit-in/id6792991286?uo=4",
     "releaseDate": "2026-07-28T07:00:00Z",
@@ -1194,7 +1107,7 @@
     "displayName": "Fit In",
     "subtitle": "迫る壁のすき間をすり抜けよう",
     "multiplayer": {
-      "order": 13,
+      "order": 19,
       "title": "Fit In",
       "playerCount": "協力・対戦",
       "summary": "迫る壁をかわすアクション。友達とのオンライン対戦や協力プレイに対応。",
@@ -1235,7 +1148,7 @@
     "displayName": "バドスマ - バドミントンオンライン対戦",
     "subtitle": "バドミントンオンライン対戦",
     "multiplayer": {
-      "order": 27,
+      "order": 31,
       "title": "バドスマ - バドミントンオンライン対戦",
       "playerCount": "オンライン対戦",
       "summary": "シャトルを打ち合う駆け引き。Game Centerで友達と対戦。",
@@ -1270,7 +1183,7 @@
     "displayName": "オエカキング - お絵描きパーティーゲーム",
     "subtitle": "お絵描きパーティーゲーム",
     "multiplayer": {
-      "order": 15,
+      "order": 21,
       "title": "オエカキング - お絵描きパーティーゲーム",
       "playerCount": "2〜8人",
       "summary": "お題の絵を描いて投票。協力イラストではふたりで一枚を完成させる。",
@@ -1302,28 +1215,33 @@
   },
   {
     "id": "6790093033",
-    "name": "オニラン！ - オンラインおにごっこ",
+    "name": "Dolls Night - ホラー鬼ごっこ",
     "category": "game",
     "categoryName": "ゲーム",
     "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/46/31/984631a9-ce33-f41b-4aa2-65b0b04caa2e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "desc": "みんなが知ってる「鬼ごっこ」を、そのまま3Dゲームになりました。",
-    "url": "https://apps.apple.com/jp/app/%E3%82%AA%E3%83%8B%E3%83%A9%E3%83%B3-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%8A%E3%81%AB%E3%81%94%E3%81%A3%E3%81%93/id6790093033?uo=4",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/8c/a5/308ca5ae-b35f-50a8-df60-dcde637a815a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "午前2時17分。灯りの消えた廃校に、鬼が歩き出す。鬼1人と調査員4人に分かれて戦う、オンライン対戦のホラー鬼ごっこ。",
+    "url": "https://apps.apple.com/jp/app/dolls-night-%E3%83%9B%E3%83%A9%E3%83%BC%E9%AC%BC%E3%81%94%E3%81%A3%E3%81%93/id6790093033?uo=4",
     "releaseDate": "2026-07-15T07:00:00Z",
     "featured": false,
     "badgeText": "",
-    "displayName": "オニラン！ - オンラインおにごっこ",
-    "subtitle": "オンラインおにごっこ",
+    "displayName": "Dolls Night - ホラー鬼ごっこ",
+    "subtitle": "ホラー鬼ごっこ",
     "multiplayer": {
-      "order": 28,
-      "title": "オニラン！ - オンラインおにごっこ",
-      "playerCount": "オンライン対戦",
-      "summary": "逃げる4人と鬼1人の3D鬼ごっこ。友達とリアルタイムで遊べる。",
+      "order": 6,
+      "title": "Dolls Night - ホラー鬼ごっこ",
+      "playerCount": "鬼1人 対 4人",
+      "summary": "設備を直して門から逃げる調査員と、それを阻む鬼。仲間を助け合うオンライン対戦。",
       "modes": [
+        "coop",
         "online",
         "versus"
       ],
       "tags": [
+        {
+          "mode": "coop",
+          "label": "協力"
+        },
         {
           "mode": "online",
           "label": "オンライン"
@@ -1333,7 +1251,8 @@
           "label": "対戦"
         }
       ]
-    }
+    },
+    "keywords": "どーるずないと おにごっこ おにらん"
   },
   {
     "id": "6788844104",
@@ -1350,7 +1269,7 @@
     "displayName": "NGワードゲームオンライン",
     "subtitle": "禁句を避けて会話する心理戦",
     "multiplayer": {
-      "order": 29,
+      "order": 32,
       "title": "NGワードゲームオンライン",
       "playerCount": "オンライン対戦",
       "summary": "自分のNGワードを言わないように会話するトークゲーム。",
@@ -1386,7 +1305,7 @@
     "displayName": "Paint Wars - 陣取りシューティング",
     "subtitle": "陣取りシューティング",
     "multiplayer": {
-      "order": 30,
+      "order": 33,
       "title": "Paint Wars - 陣取りシューティング",
       "playerCount": "オンライン対戦",
       "summary": "フィールドを塗り合い、陣地の広さを競うシューティング。",
@@ -1422,7 +1341,7 @@
     "displayName": "常識王 - みんなで早押しクイズ",
     "subtitle": "みんなで早押しクイズ",
     "multiplayer": {
-      "order": 16,
+      "order": 22,
       "title": "常識王 - みんなで早押しクイズ",
       "playerCount": "1台で最大4人",
       "summary": "4択クイズを早押し。家族や友達と同じ画面でも対戦できる。",
@@ -1478,7 +1397,7 @@
     "displayName": "Gun Battle",
     "subtitle": "反動で動く対戦アクション",
     "multiplayer": {
-      "order": 31,
+      "order": 34,
       "title": "Gun Battle",
       "playerCount": "1対1",
       "summary": "射撃の反動を使って立ち回る、手に汗握る1対1バトル。",
@@ -1514,7 +1433,7 @@
     "displayName": "CardParty - オンライントランプゲーム集",
     "subtitle": "オンライントランプゲーム集",
     "multiplayer": {
-      "order": 32,
+      "order": 35,
       "title": "CardParty - オンライントランプゲーム集",
       "playerCount": "オンライン対戦",
       "summary": "大富豪などの定番トランプをオンラインでリアルタイム対戦。",
@@ -1550,7 +1469,7 @@
     "displayName": "Wall Tactics 3D - オンライン対戦",
     "subtitle": "オンライン対戦",
     "multiplayer": {
-      "order": 33,
+      "order": 36,
       "title": "Wall Tactics 3D - オンライン対戦",
       "playerCount": "オンライン対戦",
       "summary": "壁を置いて相手の道をふさぐ、頭脳戦のボードゲーム。",
@@ -1586,7 +1505,7 @@
     "displayName": "PullBall - 引っ張りサッカー対戦",
     "subtitle": "引っ張りサッカー対戦",
     "multiplayer": {
-      "order": 34,
+      "order": 37,
       "title": "PullBall - 引っ張りサッカー対戦",
       "playerCount": "1対1",
       "summary": "指で引っ張って離してシュート。リアルタイムのサッカー対戦。",
@@ -1638,7 +1557,7 @@
     "displayName": "ブロックグリッド 81 (BlockGrid 81)",
     "subtitle": "9×9のブロックパズル",
     "multiplayer": {
-      "order": 35,
+      "order": 38,
       "title": "ブロックグリッド 81 (BlockGrid 81)",
       "playerCount": "オンライン対戦",
       "summary": "同じ順番のブロックを積み、配置と判断力でスコアを競う。",
@@ -1674,7 +1593,7 @@
     "displayName": "言葉の達人 - カタカナ禁止のワードゲーム",
     "subtitle": "カタカナ禁止のワードゲーム",
     "multiplayer": {
-      "order": 36,
+      "order": 39,
       "title": "言葉の達人 - カタカナ禁止のワードゲーム",
       "playerCount": "1台で2〜8人・オンライン2〜4人",
       "summary": "カタカナ語をカタカナなしで説明。離れた友達とワードゲーム。",
@@ -1715,7 +1634,7 @@
     "displayName": "無限にタップして世界一を目指すだけのゲーム",
     "subtitle": "タップ数を競うオンライン対戦",
     "multiplayer": {
-      "order": 37,
+      "order": 40,
       "title": "無限にタップして世界一を目指すだけのゲーム",
       "playerCount": "オンライン対戦",
       "summary": "ひたすらタップして記録を競う、オンライン連打バトル。",
@@ -1797,7 +1716,7 @@
     "displayName": "みんなdeワード人狼",
     "subtitle": "会話に隠れた言葉のズレを探そう",
     "multiplayer": {
-      "order": 17,
+      "order": 23,
       "title": "みんなdeワード人狼",
       "playerCount": "3〜8人",
       "summary": "言葉のズレから人狼を探す会話ゲーム。端末を回して遊ぶこともできる。",
@@ -1838,7 +1757,7 @@
     "displayName": "ヒット&ブロー 数当てバトル",
     "subtitle": "4桁の数字を推理して対戦",
     "multiplayer": {
-      "order": 38,
+      "order": 41,
       "title": "ヒット&ブロー 数当てバトル",
       "playerCount": "オンライン対戦",
       "summary": "4桁の数字をヒントから推理。友達との読み合いも楽しめる。",
@@ -1999,7 +1918,7 @@
     "displayName": "Voxelworms.io - ボクセルワームズ",
     "subtitle": "ブロックを奪い合うワーム対戦",
     "multiplayer": {
-      "order": 39,
+      "order": 42,
       "title": "Voxelworms.io - ボクセルワームズ",
       "playerCount": "最大8人",
       "summary": "ブロックを奪い合い、3分間を生き残るワーム対戦。",
@@ -2098,7 +2017,7 @@
     "displayName": "大喜利キング - オンライン対戦",
     "subtitle": "オンライン対戦",
     "multiplayer": {
-      "order": 40,
+      "order": 43,
       "title": "大喜利キング - オンライン対戦",
       "playerCount": "1台で2〜8人・オンライン2〜4人",
       "summary": "お題に一言で回答し、いちばん面白い答えを競う大喜利。",
@@ -2462,7 +2381,7 @@
     "displayName": "TUMU - ブロック積み上げ対戦ゲーム",
     "subtitle": "ブロック積み上げ対戦ゲーム",
     "multiplayer": {
-      "order": 41,
+      "order": 44,
       "title": "TUMU - ブロック積み上げ対戦ゲーム",
       "playerCount": "オンライン対戦",
       "summary": "タイミングよくブロックを積み、友達と高さを競う。",
@@ -2563,21 +2482,6 @@
     "keywords": "ものめも"
   },
   {
-    "id": "6758195775",
-    "name": "シンプルなパスワード管理",
-    "category": "utility",
-    "categoryName": "ツール",
-    "tag": "ツール",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/4b/d7/c44bd7c3-e68c-8f2e-eab7-071743e24b24/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "desc": "「あれ、パスワード何だっけ？」",
-    "url": "https://apps.apple.com/jp/app/%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%AA%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E7%AE%A1%E7%90%86/id6758195775?uo=4",
-    "releaseDate": "2026-01-25T08:00:00Z",
-    "featured": false,
-    "badgeText": "",
-    "displayName": "シンプルなパスワード管理",
-    "subtitle": "パスワードをまとめて管理"
-  },
-  {
     "id": "6758083475",
     "name": "シンプルなToDoリスト - ウィジェット対応",
     "category": "productivity",
@@ -2594,21 +2498,6 @@
     "keywords": "とぅーどぅー"
   },
   {
-    "id": "6759006870",
-    "name": "Math Runner - マスランナー",
-    "category": "game",
-    "categoryName": "ゲーム",
-    "tag": "ゲーム",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/f0/a0/caf0a070-7642-98a9-641c-015dec143bd8/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
-    "desc": "【計算して、増やして、撃ちまくれ！】",
-    "url": "https://apps.apple.com/jp/app/math-runner-%E3%83%9E%E3%82%B9%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC/id6759006870?uo=4",
-    "releaseDate": "2026-04-07T07:00:00Z",
-    "featured": false,
-    "badgeText": "",
-    "displayName": "Math Runner - マスランナー",
-    "subtitle": "マスランナー"
-  },
-  {
     "id": "6762439974",
     "name": "Eigly - 英語勉強 単語と文法",
     "category": "productivity",
@@ -2623,5 +2512,239 @@
     "displayName": "Eigly - 英語勉強 単語と文法",
     "subtitle": "英語勉強 単語と文法",
     "keywords": "えいご"
+  },
+  {
+    "id": "6847426938",
+    "name": "PLAYFIELD - 10競技のスポーツゲーム",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/57/85/b257853d-458a-2e63-06da-febce6484d02/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "バレー、テニス、サッカー、野球、ボウリングなど10競技を1本で。ひとりでCPUと、友達とはオンラインで試合ができます。",
+    "url": "https://apps.apple.com/jp/app/playfield-10%E7%AB%B6%E6%8A%80%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%B2%E3%83%BC%E3%83%A0/id6847426938?uo=4",
+    "releaseDate": "2026-12-15T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "PLAYFIELD - 10競技のスポーツゲーム",
+    "subtitle": "10競技のスポーツゲーム",
+    "multiplayer": {
+      "order": 1,
+      "title": "PLAYFIELD - 10競技のスポーツゲーム",
+      "playerCount": "最大8人",
+      "summary": "10種類のスポーツで対戦。6桁のコードを送れば、友達と同じチームでも遊べる。",
+      "modes": [
+        "coop",
+        "online",
+        "versus"
+      ],
+      "tags": [
+        {
+          "mode": "coop",
+          "label": "協力"
+        },
+        {
+          "mode": "online",
+          "label": "オンライン"
+        },
+        {
+          "mode": "versus",
+          "label": "対戦"
+        }
+      ]
+    },
+    "keywords": "ぷれいふぃーるど すぽーつ"
+  },
+  {
+    "id": "6848612372",
+    "name": "異変の館 - 間違い探し脱出ホラー",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/42/b5/9f42b5a8-c86a-492a-81c5-6aa361f4a6e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "最初の廊下を、よく覚えてください。何も変わっていなければ上へ、異変を見つけたら引き返して下へ。82種類の異変が待つ脱出ホラー。",
+    "url": "https://apps.apple.com/jp/app/%E7%95%B0%E5%A4%89%E3%81%AE%E9%A4%A8-%E9%96%93%E9%81%95%E3%81%84%E6%8E%A2%E3%81%97%E8%84%B1%E5%87%BA%E3%83%9B%E3%83%A9%E3%83%BC/id6848612372?uo=4",
+    "releaseDate": "2026-12-18T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "異変の館 - 間違い探し脱出ホラー",
+    "subtitle": "間違い探し脱出ホラー",
+    "multiplayer": {
+      "order": 2,
+      "title": "異変の館 - 間違い探し脱出ホラー",
+      "playerCount": "2〜4人",
+      "summary": "異変がなければ上へ、見つけたら引き返す。仲間と合図を送り合って進む脱出ホラー。",
+      "modes": [
+        "coop",
+        "online"
+      ],
+      "tags": [
+        {
+          "mode": "coop",
+          "label": "協力"
+        },
+        {
+          "mode": "online",
+          "label": "オンライン"
+        }
+      ]
+    },
+    "keywords": "いへんのやかた いへんのたち"
+  },
+  {
+    "id": "6847772648",
+    "name": "FIRST ONE - オンライン対戦パーティーゲーム",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/b5/3a/68b53a3d-5491-a442-1a61-80f946a7d36d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "走って、跳んで、押し合って、最後の1人になれ！障害物レースや生き残り戦など、全26種目を勝ち抜く3Dパーティーゲーム。",
+    "url": "https://apps.apple.com/jp/app/first-one-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AF%BE%E6%88%A6%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0/id6847772648?uo=4",
+    "releaseDate": "2026-12-16T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "FIRST ONE - オンライン対戦パーティーゲーム",
+    "subtitle": "オンライン対戦パーティーゲーム",
+    "multiplayer": {
+      "order": 3,
+      "title": "FIRST ONE - オンライン対戦パーティーゲーム",
+      "playerCount": "最大12人",
+      "summary": "障害物レースやチーム戦を勝ち抜き、総合優勝を目指す。空いた枠にはCPUが入る。",
+      "modes": [
+        "online",
+        "versus"
+      ],
+      "tags": [
+        {
+          "mode": "online",
+          "label": "オンライン"
+        },
+        {
+          "mode": "versus",
+          "label": "対戦"
+        }
+      ]
+    },
+    "keywords": "ふぁーすとわん"
+  },
+  {
+    "id": "6850956743",
+    "name": "Clay Clay 粘土でかくれんぼ＆お題対決",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/d8/b6/f9d8b6d5-afa0-2392-9134-b1355f9a7c28/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "desc": "指でつまめば伸び、押せばへこむ。粘土でお題を作って見せ合ったり、体を変形させてジオラマに隠れたりして遊べます。",
+    "url": "https://apps.apple.com/jp/app/clay-clay-%E7%B2%98%E5%9C%9F%E3%81%A7%E3%81%8B%E3%81%8F%E3%82%8C%E3%82%93%E3%81%BC-%E3%81%8A%E9%A1%8C%E5%AF%BE%E6%B1%BA/id6850956743?uo=4",
+    "releaseDate": "2026-12-24T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "Clay Clay 粘土でかくれんぼ＆お題対決",
+    "subtitle": "粘土でかくれんぼ＆お題対決",
+    "shortName": "Clay Clay",
+    "multiplayer": {
+      "order": 4,
+      "title": "Clay Clay 粘土でかくれんぼ＆お題対決",
+      "playerCount": "2〜8人・1台でも",
+      "summary": "お題を粘土で作って見せ合ったり、粘土の体で風景に紛れてかくれんぼしたり。",
+      "modes": [
+        "local",
+        "online",
+        "versus"
+      ],
+      "tags": [
+        {
+          "mode": "local",
+          "label": "1台で"
+        },
+        {
+          "mode": "online",
+          "label": "オンライン"
+        },
+        {
+          "mode": "versus",
+          "label": "対戦"
+        }
+      ]
+    },
+    "keywords": "くれいくれい ねんど"
+  },
+  {
+    "id": "6850780088",
+    "name": "REAL ROYALE - ARサバゲー対戦",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/ad/95/abad9552-2054-6a02-92d2-a5b1f0edab23/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "desc": "いつもの部屋や広場が、そのまま戦場に。カメラで目の前の友達をねらう、体を動かすARシューティングゲーム。",
+    "url": "https://apps.apple.com/jp/app/real-royale-ar%E3%82%B5%E3%83%90%E3%82%B2%E3%83%BC%E5%AF%BE%E6%88%A6/id6850780088?uo=4",
+    "releaseDate": "2026-12-24T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "REAL ROYALE - ARサバゲー対戦",
+    "subtitle": "ARサバゲー対戦",
+    "multiplayer": {
+      "order": 5,
+      "title": "REAL ROYALE - ARサバゲー対戦",
+      "playerCount": "2〜6人・1人1台",
+      "summary": "同じ場所に集まり、カメラで相手をねらって撃ち合う。ルールは3種類。",
+      "modes": [
+        "versus"
+      ],
+      "tags": [
+        {
+          "mode": "versus",
+          "label": "対戦"
+        }
+      ]
+    },
+    "keywords": "りあるろわいやる さばげー"
+  },
+  {
+    "id": "6847629953",
+    "name": "Color Blend - 絵の具を混ぜる色合わせゲーム",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/d5/9b/31d59b67-6119-c709-368e-1b487d12c676/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "desc": "赤・黄・青・白・黒の絵の具を混ぜて、お題と同じ色を作るタイムアタック。0.1さじずつ足して、100%の一致を目指そう。",
+    "url": "https://apps.apple.com/jp/app/color-blend-%E7%B5%B5%E3%81%AE%E5%85%B7%E3%82%92%E6%B7%B7%E3%81%9C%E3%82%8B%E8%89%B2%E5%90%88%E3%82%8F%E3%81%9B%E3%82%B2%E3%83%BC%E3%83%A0/id6847629953?uo=4",
+    "releaseDate": "2026-12-17T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "Color Blend - 絵の具を混ぜる色合わせゲーム",
+    "subtitle": "絵の具を混ぜる色合わせゲーム",
+    "keywords": "からーぶれんど"
+  },
+  {
+    "id": "6845691272",
+    "name": "スッキリ毛穴 - 角栓抜き＆毛抜き＆ニキビ潰し",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/45/70/4c45707b-aa0a-f2f0-3394-20c5a80880f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "desc": "リアルな3Dの毛穴から、角栓をニュルッと引き抜く。音と振動も楽しい、毛穴ケアとおじさん育成のゲーム。",
+    "url": "https://apps.apple.com/jp/app/%E3%82%B9%E3%83%83%E3%82%AD%E3%83%AA%E6%AF%9B%E7%A9%B4-%E8%A7%92%E6%A0%93%E6%8A%9C%E3%81%8D-%E6%AF%9B%E6%8A%9C%E3%81%8D-%E3%83%8B%E3%82%AD%E3%83%93%E6%BD%B0%E3%81%97/id6845691272?uo=4",
+    "releaseDate": "2026-12-13T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "スッキリ毛穴 - 角栓抜き＆毛抜き＆ニキビ潰し",
+    "subtitle": "角栓抜き＆毛抜き＆ニキビ潰し",
+    "keywords": "すっきりけあな"
+  },
+  {
+    "id": "6844409128",
+    "name": "REEL JAPAN - 釣りゲーム",
+    "category": "game",
+    "categoryName": "ゲーム",
+    "tag": "ゲーム",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/e7/de/b9e7dedb-bfbb-36b7-1f74-56f81937a4c5/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+    "desc": "竿を出す場所を選び、潮を読み、魚との駆け引きを楽しむ。日本各地22か所の釣り場で49種の魚を集める釣りゲーム。",
+    "url": "https://apps.apple.com/jp/app/reel-japan-%E9%87%A3%E3%82%8A%E3%82%B2%E3%83%BC%E3%83%A0/id6844409128?uo=4",
+    "releaseDate": "2026-12-15T08:00:00Z",
+    "featured": false,
+    "badgeText": "",
+    "displayName": "REEL JAPAN - 釣りゲーム",
+    "subtitle": "日本各地を巡る釣りゲーム",
+    "keywords": "りーるじゃぱん つり"
   }
 ]

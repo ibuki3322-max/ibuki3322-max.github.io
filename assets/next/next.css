@@ -20,7 +20,7 @@ header {position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-co
 .name {font-weight:600;font-size:18px}
 nav {display:flex;gap:clamp(18px,2.6vw,38px)}
 nav svg {display:none;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-nav a:hover,footer a:hover,.extra a:hover,.step button:hover,#close:hover {text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+nav a:hover,footer a:hover {text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 
 h1,h2 {font-weight:700;line-height:1.12;letter-spacing:-.025em;font-feature-settings:"palt";text-wrap:balance}
 #hero {height:125svh;color:var(--pale)}
@@ -77,41 +77,63 @@ footer span {margin-right:auto}
 
 #tip {position:fixed;z-index:4;top:0;left:0;padding:5px 13px;border-radius:10px;background:var(--ink);color:#fff;font-size:14px;font-weight:700;white-space:nowrap;pointer-events:none}
 
-dialog {position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:0;background:transparent;color:var(--ink);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;cursor:grab}
+/* ---- One app: a dark stage lit in the icon's own colour (--room is set per app) ---- */
+dialog {position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:0;background:transparent;color:var(--pale);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;cursor:grab;scrollbar-width:none}
+dialog::-webkit-scrollbar {display:none}
 dialog:active {cursor:grabbing}
 dialog::backdrop {background:transparent}
+dialog :focus-visible {outline-color:var(--pale)}
+html:not(.gl) dialog {background:var(--room,#141416)}
 body:has(dialog[open]) {overflow:hidden}
-.info {position:absolute;left:52%;top:50%;translate:0 -50%;width:min(43vw,640px);cursor:auto}
-.meta {font-weight:500;font-size:15px}
-.info h2 {font-size:clamp(34px,min(5vw,calc(43vw / var(--len,8))),80px);margin:10px 0 14px;word-break:auto-phrase;overflow-wrap:anywhere}
-.info .sub {font-weight:600;font-size:18px}
-.desc {margin-top:10px}
-.row {display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.extra {display:flex;flex-wrap:wrap;gap:0 24px;margin-top:10px;font-weight:600;font-size:15px;line-height:44px}
-#close,.step button {border-radius:8px}
-#close {position:fixed;z-index:1;top:calc(12px + env(safe-area-inset-top,0px));right:var(--gutter);height:44px;font-weight:600}
-.step {position:fixed;left:var(--gutter);right:var(--gutter);bottom:calc(20px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;pointer-events:none}
-.step button {pointer-events:auto;height:44px;font-weight:600}
-dialog[open] .info {animation:enter .5s cubic-bezier(.2,.75,.2,1) .12s backwards}
-@keyframes enter {from {opacity:0;transform:translateY(26px)}}
+.sheet {position:absolute;left:54%;top:50%;translate:0 -50%;width:min(39vw,600px);cursor:auto}
+.meta {font-size:15px;opacity:.72}
+.info h2 {font-size:clamp(34px,min(5vw,calc(39vw / var(--len,8))),80px);margin:10px 0 16px;word-break:auto-phrase;overflow-wrap:anywhere}
+.info .sub {font-weight:600;font-size:19px;line-height:1.55}
+.info .sub {word-break:auto-phrase}
+.info :is(.sub,.desc) {text-wrap:pretty}
+.desc {margin-top:12px;line-height:1.8;color:#f5f5f7d1}
+.links {display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.extra {display:contents}
+.links a {padding:0 17px;border-radius:20px;background:#ffffff1f;font-weight:600;font-size:15px;line-height:40px;transition:background .2s}
+.links a:hover {background:#ffffff38}
+.dock {display:flex;gap:12px;margin-top:30px}
+.dock .solid {order:-1;background:var(--pale);color:#000;height:54px;border-radius:27px;padding:0 34px}
+.round {width:54px;height:54px;flex:none;display:grid;place-items:center;border-radius:50%;background:#ffffff1f;transition:background .2s,scale .2s}
+.round:hover {background:#ffffff38}
+.round:active {scale:.92}
+.round svg {width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#close {position:fixed;z-index:1;top:calc(14px + env(safe-area-inset-top,0px));right:var(--gutter);width:44px;height:44px}
+dialog[open] .info > * {animation:enter .55s cubic-bezier(.2,.75,.2,1) backwards}
+dialog[open] .info > :nth-child(1) {animation-delay:.1s}
+dialog[open] .info > :nth-child(2) {animation-delay:.14s}
+dialog[open] .info > :nth-child(3) {animation-delay:.19s}
+dialog[open] .info > :nth-child(4) {animation-delay:.24s}
+dialog[open] .info > :nth-child(5) {animation-delay:.29s}
+@keyframes enter {from {opacity:0;transform:translateY(22px)}}
 
 @media (max-width:760px),(max-aspect-ratio:1/1) {
-  /* Text and buttons follow each other, so a long description pushes the buttons down. */
-  dialog[open] {display:flex;flex-direction:column}
-  .info {position:relative;left:0;top:0;translate:none;flex:none;width:auto;margin:47dvh var(--gutter) 0;padding-bottom:18px}
-  .step {position:static;flex:none;margin-top:auto;padding:0 var(--gutter) calc(20px + env(safe-area-inset-bottom,0px))}
-  .info h2 {font-size:clamp(28px,min(10vw,calc(90vw / var(--len,8))),64px);margin:4px 0 8px}
-  .info .sub {font-size:16px}
-  .row {margin-top:18px}
+  /* The pictures take the upper half; the store button waits at the thumb, however long the text is. */
+  .sheet {position:static;translate:none;width:auto;min-height:100%;display:flex;flex-direction:column;padding-top:51dvh}
+  .info {padding:0 var(--gutter) 26px}
+  .info h2 {font-size:clamp(30px,min(11vw,calc(90vw / var(--len,8))),68px);margin:4px 0 10px}
+  .info .sub {font-size:17px}
+  .desc {font-size:16px;margin-top:8px}
+  .links {margin-top:18px}
+  .dock {position:sticky;bottom:0;margin-top:auto;padding:22px var(--gutter) calc(16px + env(safe-area-inset-bottom,0px));background:linear-gradient(0deg,var(--room) 72%,transparent);pointer-events:none}
+  .dock > * {pointer-events:auto}
+  .dock .solid {order:0;flex:1;padding:0}
+  html:not(.gl) .sheet {padding-top:90px}
   #cards {--slot:72px;gap:26px 28px;padding-top:20px}
   .open {gap:16px}
   .tools {gap:0 14px;padding-top:calc(10px + env(safe-area-inset-top,0px))}
   .cats {gap:0 18px}
 }
 @media (max-height:480px) {
-  .info h2 {font-size:28px}
+  .info h2 {font-size:28px;margin:4px 0 6px}
+  .sheet {max-height:96dvh}
   .copy {gap:10px}
-  .row {margin-top:12px}
+  .desc {font-size:14px;line-height:1.6;margin-top:6px}
+  .links,.dock {margin-top:12px}
 }
 @media (prefers-reduced-motion:reduce) {::view-transition-group(*),::view-transition-old(*),::view-transition-new(*) {animation:none!important} *,*::before,*::after {transition:none!important;animation:none!important}}
 /* Phones: the menu becomes icons; the words stay for screen readers. */

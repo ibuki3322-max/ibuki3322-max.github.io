@@ -63,6 +63,18 @@ def floor_color(image):
     return rgb
 
 
+def stage_light(color):
+    """The same hue, deep and saturated: the light behind an app on the dark stage."""
+    _, a, b = to_oklab(color)
+    chroma = math.hypot(a, b)
+    if chroma < .03:
+        return [112, 112, 118]
+    chroma, hue = .19, math.atan2(b, a)
+    while (rgb := from_oklch(.56, chroma, hue)) is None:
+        chroma -= .004
+    return rgb
+
+
 def flat_icon(path):
     image = Image.open(path).convert("RGBA").resize((CELL, CELL), Image.LANCZOS)
     flat = Image.new("RGBA", image.size, "white")
@@ -125,7 +137,7 @@ def dress_details():
         # Half-width characters take about half the room of kana; long titles wrap onto two lines.
         length = sum(.6 if ord(c) < 256 else 1 for c in title)
         length = max(8, length / 2 + 1.5) if length > 13 else max(5, length + .3)
-        body = f'<body style="--tint:#{bytes(color).hex()};--len:{length:.1f}">'
+        body = f'<body style="--tint:#{bytes(color).hex()};--light:#{bytes(stage_light(color)).hex()};--len:{length:.1f}">'
         for pattern, new in ((r"<body[^>]*>", body), (r"<header\b.*?</header>", header), (r"<footer\b.*?</footer>", footer)):
             page, count = re.subn(pattern, lambda _: new, page, flags=re.S)
             if count != 1:
@@ -155,7 +167,7 @@ def main():
         data.append({"id": app["id"], "at": i, "name": name, "sub": app["subtitle"], "desc": app["desc"],
                      "url": app["url"], "date": app["releaseDate"][:10], "cat": app["category"],
                      "catName": app["categoryName"], "words": words, "rate": ratings.get(app["id"], 0),
-                     "links": links, "color": floor_color(flat)})
+                     "links": links, "color": floor_color(flat), "light": stage_light(floor_color(flat))})
         # The detail page is the source for screenshots; the size suffix is chosen in the browser.
         detail = (ROOT / "apps" / f"{app['id']}.html").read_text()
         shots.append([u.rsplit("/", 1)[0].removeprefix(THUMBS) for u in re.findall(r'<img[^>]+src="([^"]+)"', detail)
