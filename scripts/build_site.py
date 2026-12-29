@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build both catalogs and the sitemap from data/apps.json."""
+"""Build the top page, the multiplayer catalog and the sitemap from data/apps.json."""
 import hashlib
 import html
 import json
@@ -212,7 +212,8 @@ def main():
         app["ratings"] = ratings["counts"].get(app["id"])
     games = sorted((app for app in apps if app.get("multiplayer")), key=lambda app: app["multiplayer"]["order"])
     build_related(apps)
-    build_page(sorted(apps, key=lambda app: not app.get("featured")))
+    import build_next  # imported here because it uses this module
+    build_next.main()
     build_page(games, multiplayer=True)
     ranking = ROOT / "data/download-order.json"
     downloads = json.loads(ranking.read_text(encoding="utf-8")) if ranking.exists() else None

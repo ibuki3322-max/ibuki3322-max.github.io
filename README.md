@@ -14,7 +14,9 @@
 python3 scripts/build_site.py
 ```
 
-`index.html` と `multiplayer.html` は `scripts/library.html` と `scripts/symbols.svg` から生成します。両ページの共通スタイルは `assets/library.css`、検索・絞り込み・お気に入りは `assets/library.js` にあります。お気に入りと表示形式は同じブラウザのローカルストレージに保存されます。
+トップページ `index.html` は `scripts/next.html` から `scripts/build_next.py` が生成します（Pillow が必要です）。3D の動きは `assets/next/next.js`、見た目は `assets/next/next.css` にあります。`assets/next/` のアイコン画像とスクリーンショット一覧も同時に作り直します。スクリーンショットは詳細ページの画像から読み取ります。
+
+`multiplayer.html` は `scripts/library.html` と `scripts/symbols.svg` から生成します。スタイルは `assets/library.css`、検索・絞り込み・お気に入りは `assets/library.js` にあります。お気に入りと表示形式は同じブラウザのローカルストレージに保存されます。
 
 ビルド時に `assets/apps-data.js`、`sitemap.xml`、`robots.txt` も再生成します。詳細ページの本文と画像は別途編集し、共通の見た目は `assets/detail.css` で調整します。
 
