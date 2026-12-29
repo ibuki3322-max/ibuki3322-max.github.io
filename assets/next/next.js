@@ -7,6 +7,7 @@
   const mix = (a, b, t) => Array.isArray(a) ? a.map((v, i) => v + (b[i] - v) * t) : a + (b - a) * t;
   const ease = t => { t = clamp(t); return t * t * t * (t * (t * 6 - 15) + 10); };
   const random = i => { const v = Math.sin(i * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v); };
+  const play = document.body.classList.contains('play');   // the multiplayer page: other formation, same stage
   let wake = () => {}, layout = () => {};
 
   /* ================= Store: search, categories, order ================= */
@@ -16,12 +17,12 @@
     .replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96));
   const words = APPS.map(a => norm(a.words));
   const byName = new Intl.Collator('ja', {numeric:true, sensitivity:'base'});
-  const orders = {new:(a, b) => b - a, rate:(a, b) => APPS[b].rate - APPS[a].rate || b - a,
-    name:(a, b) => byName.compare(APPS[a].name, APPS[b].name)};
+  const orders = {new:(a, b) => APPS[b].at - APPS[a].at, rate:(a, b) => APPS[b].rate - APPS[a].rate || APPS[b].at - APPS[a].at,
+    name:(a, b) => byName.compare(APPS[a].name, APPS[b].name), best:(a, b) => a - b};
   let cat = '', visible = [];
   function filter() {
     const query = norm($('#q').value).trim().split(/\s+/);
-    visible = APPS.map((_, i) => i).filter(i => (!cat || APPS[i].cat === cat) && query.every(w => words[i].includes(w)));
+    visible = APPS.map((_, i) => i).filter(i => (!cat || APPS[i].cat.split(' ').includes(cat)) && query.every(w => words[i].includes(w)));
     visible.sort(orders[$('#sort').value]);
     const on = new Set(visible);
     cards.forEach((c, i) => { c.hidden = !on.has(i); });
@@ -83,6 +84,7 @@
   $('#close').addEventListener('click', () => dialog.close());
   $('#prev').addEventListener('click', () => neighbour(-1));
   $('#next').addEventListener('click', () => neighbour(1));
+  dialog.addEventListener('scroll', () => wake(), {passive:true});
   dialog.addEventListener('keydown', e => {
     if (e.key === 'ArrowRight') neighbour(1);
     if (e.key === 'ArrowLeft') neighbour(-1);
@@ -493,10 +495,10 @@
   function paintName() {
     if (nameWide === wide) return;
     nameWide = wide;
-    const lines = wide ? ['Ibuki Yoshida'] : ['Ibuki', 'Yoshida'];
+    const title = $('h1'), lines = wide ? [title.textContent] : title.dataset.lines.split('|');
     const c = document.createElement('canvas'), g = c.getContext('2d', {willReadFrequently:true}), size = 236;
     const setup = () => {
-      g.font = `800 ${size}px -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif`;
+      g.font = `800 ${size}px -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue","Hiragino Sans","Noto Sans JP",Arial,sans-serif`;
       if ('letterSpacing' in g) g.letterSpacing = -size * .02 + 'px';
     };
     setup();
@@ -539,8 +541,8 @@
     if (i < 0) return;
     shotsReady.then(() => {
       if (albumOf !== i || !shotList) return;
-      const mine = album = shotList[i].map(() => ({show:0, ratio:0}));
-      shotList[i].forEach((path, k) => {
+      const list = shotList[APPS[i].at], mine = album = list.map(() => ({show:0, ratio:0}));
+      list.forEach((path, k) => {
         const img = new Image();
         img.crossOrigin = 'anonymous';
         img.onload = () => {
@@ -570,7 +572,8 @@
     const g = c.getContext('2d', {willReadFrequently:true});
     gl.activeTexture(gl.TEXTURE1);
     for (let i = 0; i < N; i++) {
-      g.drawImage(atlas, i % COLS * CELL, Math.floor(i / COLS) * CELL, CELL, CELL, 0, 0, CELL, CELL);
+      const {at} = APPS[i];
+      g.drawImage(atlas, at % COLS * CELL, Math.floor(at / COLS) * CELL, CELL, CELL, 0, 0, CELL, CELL);
       gl.texSubImage3D(gl.TEXTURE_2D_ARRAY, 0, 0, 0, i, CELL, CELL, 1, gl.RGBA, gl.UNSIGNED_BYTE, c);
     }
     gl.generateMipmap(gl.TEXTURE_2D_ARRAY);
@@ -629,20 +632,66 @@
      Three tiles wide with a half twist, so the outer row is a single line that
      goes round twice. Tiles travel along it; the twist itself stays in place. */
   const RADIUS = 7.1, TWISTS = 3, core = Math.round(N / 3), edge = N - core;
+  const twist = u => u * TWISTS / 2 + .5;
+  let tall = null;   // how phones frame the ribbon
   function onRibbon(i, flow) {
     const inner = i % 3 === 1 && (i - 1) / 3 < core;
     const k = inner ? (i - 1) / 3 : i - Math.min(core, Math.ceil((i - 1) / 3));
     const u = (inner ? k / core : k / edge * 2) * Math.PI * 2 + flow, w = inner ? 0 : 1.13;
     const e = [Math.cos(u), 0, Math.sin(u)], along = [-Math.sin(u), 0, Math.cos(u)];
-    const f = u * TWISTS / 2 + .5, up = [Math.sin(f) * e[0], Math.cos(f), Math.sin(f) * e[2]];
+    const f = twist(u), up = [Math.sin(f) * e[0], Math.cos(f), Math.sin(f) * e[2]];
     const front = cross(along, up);
     // Tiles turn over in place as the twist carries them past level, so icons stay upright.
     const roll = Math.PI * ease(.5 - Math.cos(f) / .7);
     return {P:[e[0] * RADIUS + up[0] * w, up[1] * w, e[2] * RADIUS + up[2] * w], Q:qmul(basis(along, up, front), [0, 0, Math.sin(roll / 2), Math.cos(roll / 2)])};
   }
 
+  /* The multiplayer page: two crossing orbits that turn against each other around the title. */
+  const orbits = [{r:6.3, tilt:.21, way:1, n:Math.round(N * .56)}, {r:5, tilt:-.21, way:-1}];
+  orbits[1].n = N - orbits[0].n;
+  const orbitPoint = ({r, tilt}, a) => [Math.cos(a) * r * Math.cos(tilt), Math.cos(a) * r * Math.sin(tilt), Math.sin(a) * r];
+  function onOrbit(i, flow, eye) {
+    const o = orbits[i < orbits[0].n ? 0 : 1], k = i < orbits[0].n ? i : i - orbits[0].n;
+    const P = orbitPoint(o, k / o.n * Math.PI * 2 + flow * o.way * 1.6), out = unit(P), side = unit(cross([0, 1, 0], out));
+    // Tiles lean outward like seats on a carousel, yet always show their icon to the viewer.
+    return {P, Q:slerp(facingFrom(P, eye), basis(side, cross(out, side), out), .3)};
+  }
+
+  /* Step back until every tile is inside the screen, then centre the formation between
+     the header and the button, with the title in the middle. On wide windows the ribbon
+     has its own framing. */
+  function fitRing() {
+    tall = null;
+    if (wide && !play) return;
+    const TAN0 = .42, a = W / H, elev = play ? wide ? .55 : .85 : .9, turn = play ? -.12 : -.3, heroTop = $('#hero').getBoundingClientRect().top;
+    const top = 1 - 2 * ($('header').offsetHeight + 4) / H, low = 1 - 2 * ($('.copy .solid').getBoundingClientRect().top - heroTop - 14) / H;
+    const way = [Math.sin(turn) * Math.cos(elev), Math.sin(elev), Math.cos(turn) * Math.cos(elev)], v = lookAt(way, [0, 0, 0]);
+    const points = [];
+    if (play) for (const o of orbits) for (let k = 0; k < 60; k++) points.push(orbitPoint(o, k / 30 * Math.PI));
+    else for (let k = 0; k < 90; k++) {
+      const u = k / 90 * Math.PI * 2, f = twist(u);
+      for (const w of [-1.13, 1.13]) points.push([Math.cos(u) * (RADIUS + Math.sin(f) * w), Math.cos(f) * w, Math.sin(u) * (RADIUS + Math.sin(f) * w)]);
+    }
+    const extent = dist => {
+      let x0 = 9, x1 = -9, y0 = 9, y1 = -9;
+      for (const q of points) {
+        const d = (dist - dot(q, v.z)) * TAN0, r = .58 / d, x = dot(q, v.x) / d / a, y = dot(q, v.y) / d;
+        x0 = Math.min(x0, x - r / a); x1 = Math.max(x1, x + r / a); y0 = Math.min(y0, y - r); y1 = Math.max(y1, y + r);
+      }
+      return {x0, x1, y0, y1};
+    };
+    let near = 10, far = 90;
+    for (let n = 0; n < 16; n++) {
+      const m = (near + far) / 2, q = extent(m);
+      if (q.x1 - q.x0 <= 2 - 32 / W && q.y1 - q.y0 <= top - low) far = m; else near = m;
+    }
+    const q = extent(far);
+    tall = {dist:far, eye:way.map(k => k * far), mid:[(q.x0 + q.x1) / 2 * a * far * TAN0, (q.y0 + q.y1) / 2 * far * TAN0], half:(q.x1 - q.x0) / 2 * a * far * TAN0 * (play ? wide ? .47 : .5 : .68), lift:wide ? .06 : (RADIUS + 1.6) / far,
+      shift:[-(q.x0 + q.x1) / 2, (top + low) / 2 - (q.y0 + q.y1) / 2]};
+  }
+
   /* ================= Formation 2: a tunnel around the camera ================= */
-  const STEP = .36, LENGTH = N * STEP, TUNNEL = 3.5, EYE = 18;
+  const STEP = Math.max(.36, 38 / N), LENGTH = N * STEP, TUNNEL = 3.5, EYE = 18;
   function inTunnel(i, travel) {
     const z = EYE + 2.5 - LENGTH + (((travel + i * STEP) % LENGTH) + LENGTH) % LENGTH;
     const a = i * Math.PI * 2 / 8.62 + z * .04;
@@ -684,6 +733,7 @@
     heroH = $('#hero').offsetHeight;
     storeTop = $('#store').offsetTop;
     paintName();
+    fitRing();
     layout();
     slots.forEach(s => { s.x = s.tx; s.y = s.ty; });
   }
@@ -692,9 +742,9 @@
   let TAN = .4;
   const LONG = Math.tan(15.5 * Math.PI / 180);
   function shots() {
-    const elev = wide ? .4 : .82, dist = wide ? Math.max(16.2, 25.5 / (W / H)) : 21;
+    const elev = .4, dist = Math.max(16.2, 25.5 / (W / H));
     return [
-      {eye:[-.3 * dist * Math.cos(elev), Math.sin(elev) * dist, .954 * dist * Math.cos(elev)], at:[0, 0, 0], shift:[0, wide ? .13 : .16], span:10, tan:.42},
+      tall ? {eye:tall.eye, at:[0, 0, 0], shift:tall.shift, span:14, tan:.42} : {eye:[-.3 * dist * Math.cos(elev), Math.sin(elev) * dist, .954 * dist * Math.cos(elev)], at:[0, 0, 0], shift:[0, .13], span:10, tan:.42},
       {eye:[0, 0, EYE], at:[0, 0, EYE - 9], shift:[0, 0], span:13, tan:.72},
       {eye:[0, 0, H / unitPx / (2 * LONG)], at:[0, 0, 0], shift:[0, 0], span:Math.max(W, H) / unitPx / 2 + 2, tan:LONG},
     ];
@@ -752,6 +802,7 @@
     heroCopy.style.visibility = q1 > .3 ? 'hidden' : '';
 
     /* Camera */
+    const zoom = tall ? tall.dist / 21 : 1;   // how much farther back than the original phone view
     const set = shots(), e1 = ease(q1), e2 = ease(q2);
     const join = (a, b, t) => Object.fromEntries(Object.keys(a).map(k => [k, mix(a[k], b[k], t)]));
     SUN = unit(mix(mix([-.5, .85, .7], [-.42, .62, 1.5], e2), wide ? [-.1, .75, 1.9] : [-.1, .25, 2.4], Math.max(...chosen)));
@@ -789,7 +840,8 @@
     if (pulse) busy = true;
 
     /* Close-up of the chosen app */
-    const anchor = wide ? [W * .27, H * .5, Math.min(W * .27, H * .5, 380)] : [W * .5, H * .255, Math.min(W * .54, H * .29)];
+    const lift = picked >= 0 ? dialog.scrollTop : 0;   // on phones the pictures scroll away with the text
+    const anchor = wide ? [W * .27, H * .5, Math.min(W * .27, H * .5, 380)] : [W * .5, H * .255 - lift, Math.min(W * .54, H * .29)];
     const depth = Math.min(reach * .9, 14), pxWorld = 2 * TAN * depth / H;
     const near = unproject(anchor[0], anchor[1], depth);
     tilt[0] = follow(tilt[0], picked >= 0 && pointer.on ? clamp((pointer.x - anchor[0]) / W, -1, 1) * .7 : 0, 6, .002);
@@ -832,7 +884,7 @@
 
       if (a1 < 1) {
         const lag = clamp((intro - r * .5) / 1.6), k = 1 - (1 - lag) ** 4;
-        ({P, Q} = onRibbon(i, flow - (1 - k) * 2.4));
+        ({P, Q} = play ? onOrbit(i, flow - (1 - k) * 2.4, set[0].eye) : onRibbon(i, flow - (1 - k) * 2.4));
         if (k < 1) {
           P = P.map((v, j) => v * (1 + (1 - k) * (1.2 + r2)) + (j === 1 ? (1 - k) * (r - .5) * 14 : 0));
           Q = qmul(Q, turnY((1 - k) * 5 * (r - .5)));
@@ -846,12 +898,12 @@
       }
       if (gather && a2 <= 0) {
         const y1 = 1 - 2 * (i + .5) / N, ring = Math.sqrt(1 - y1 * y1), a = i * 2.39996 + swirl * (.7 + .6 * Math.abs(y1));
-        const out = [Math.cos(a) * ring, y1, Math.sin(a) * ring], size = 2.35 + Math.sin(swirl * 2.2) * .08;
+        const out = [Math.cos(a) * ring, y1, Math.sin(a) * ring], size = (2.35 + Math.sin(swirl * 2.2) * .08) * zoom * Math.min(1, Math.sqrt(N / 100));   // fewer tiles, smaller ball
         const share = gather * (.86 + .28 * r);
         P = mix(P, ball.map((v, j) => v + out[j] * size), share);
         const x = unit(cross([0, 1, .01], out));
         Q = share > 0 ? slerp(Q, basis(x, cross(out, x), out), Math.min(1, share)) : qmul(Q, turnY(share * (r - .5) * 9));
-        scale *= 1 - .42 * clamp(share);
+        scale *= 1 - (1 - .58 * zoom) * clamp(share);
       }
       s.on = follow(s.on, s.live ? 1 : 0, 9, .004);
       if (a2 > 0) {
@@ -919,7 +971,7 @@
 
     const named = clamp((intro - .2) / .9) * clamp(1 - q1 * 3.2) * (1 - Math.max(...gone));
     draw({night:1 - e2, wall:mix(-14, -THICK - .22, ease(q2 * 1.15)), wallOn:ease(q2 * 2 - .7),
-      fog:mix(mix(.026, .047, e1), 0, ease(q2 * 1.6)) * (1 - Math.max(...chosen)), named, base, slabs, tint:tints[Math.max(0, picked)],
+      fog:mix(mix(.026 / zoom, .047, e1), 0, ease(q2 * 1.6)) * (1 - Math.max(...chosen)), named, base, slabs, tint:tints[Math.max(0, picked)],
       focus:[mix((Math.hypot(...set[0].eye) - (wide ? 1.2 : 0)) * .84, 7, e1),   // just in front of the name, whatever the window
          mix(.62, 0, ease(q2 * 2)) * (1 - Math.max(...chosen)) + Math.max(0, gather) * .3, .12],
       warp:warp * .34 + Math.max(0, gatherV) * .004 * (pull ? 1 : 0) + (pull ? 0 : Math.min(.12, Math.max(0, -gatherV) * .02)),
@@ -1052,14 +1104,15 @@
       gl.generateMipmap(gl.TEXTURE_2D);
       gl.bindFramebuffer(gl.FRAMEBUFFER, lens.fbo);
       u = use(nameProg);
-      const half = wide ? 7.9 : 3.95;
+      // On phones the pane floats just in front of the ring, so no tile covers a letter.
+      const lift = tall ? tall.lift : 0, half = tall ? tall.half * (1 - lift) : 7.9;
       feed(u, 'uScene', UNIT.scene, lens.scene.tex);
       gl.uniform1i(u.uName, UNIT.name);
       gl.uniform1f(u.uAlpha, named);
       gl.uniform2f(u.uTexelN, 1 / nameSize[0], 1 / nameSize[1]);
       gl.uniform3fv(u.uBX, base.x); gl.uniform3fv(u.uBY, base.y); gl.uniform3fv(u.uBZ, base.z);
       gl.uniform4f(u.uTouch, pointer.x / W, 1 - pointer.y / H, pointer.on ? 1 : 0, 0);
-      gl.uniform3fv(u.uO, base.y.map((v, j) => v * (wide ? 1.75 : 2.3) - base.z[j] * (wide ? 1.2 : 0)));
+      gl.uniform3fv(u.uO, base.y.map((v, j) => tall ? (base.x[j] * tall.mid[0] + v * tall.mid[1]) * (1 - lift) + base.z[j] * lift * tall.dist : v * 1.75 - base.z[j] * (wide ? 1.2 : 0)));
       gl.uniform3fv(u.uU, base.x.map(v => v * half));
       gl.uniform3fv(u.uV, base.y.map(v => v * half * nameRatio));
       gl.enable(gl.BLEND);
