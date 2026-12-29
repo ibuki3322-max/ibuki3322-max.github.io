@@ -18,9 +18,7 @@ python3 scripts/build_site.py
 
 2つのページの違い（題名、絞り込み、並び順、掲載作品）は `scripts/build_next.py` の `main()` にあります。`<body class="play">` のとき、3D の並びは帯ではなく、すれ違う2つの輪になります。
 
-以前の一覧で使っていた `scripts/library.html`、`scripts/symbols.svg`、`assets/library.css`、`assets/library.js`、`assets/apps-data.js` は、今のページからは読み込まれていません。
-
-ビルド時に `assets/apps-data.js`、`sitemap.xml`、`robots.txt` も再生成します。詳細ページの本文と画像は別途編集します。共通の見た目は `assets/detail.css`、立体アイコンと高画質の画像への切り替えは `assets/next/detail.js` です。ヘッダー、フッター、アイコンから取った背景色はビルドのたびに入れ直します。
+ビルド時に `sitemap.xml`、`robots.txt` も再生成します。詳細ページの本文と画像は別途編集します。共通の見た目は `assets/detail.css`、立体アイコンと高画質の画像への切り替えは `assets/next/detail.js` です。ヘッダー、フッター、アイコンから取った背景色はビルドのたびに入れ直します。
 
 ## ページの切り替えと関連アプリ
 
